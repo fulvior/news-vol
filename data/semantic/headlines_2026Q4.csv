@@ -5129,3 +5129,87 @@ date,region,topic,kind,tone,source,title
 2026-12-03,us,trade_tariffs,stressed,0.0859,ibtimes.com,China's Tech Giants Rethink Billions in Nvidia Spending After New US Export Curbs
 2026-12-03,us,trade_tariffs,stressed,0.0469,wcbm.com,JD Vance Asked for an Alternative to Tariffs. Here It Is.
 2026-12-03,us,trade_tariffs,stressed,0.0295,connectradio.fm,Nvidia general counsel faces questions from lawmakers about export controls and Chinese smuggling - Connect FM | Local News Radio
+2026-12-04,europe,energy,calm,-0.0564,leparisien.fr,Prix des carburants dans l'Oise : où trouver les stations les moins chères ce vendredi 4 décembre ?
+2026-12-04,europe,energy,calm,-0.0354,leparisien.fr,Prix des carburants dans Paris : où trouver les stations les moins chères ce vendredi 4 décembre ?
+2026-12-04,europe,energy,calm,-0.0076,netzwelt.de,Spritpreise jucken mich nicht: Volvo verscherbelt den EX30 für unter 100 Euro im Monat
+2026-12-04,europe,energy,stressed,0.0104,lagazzettadelmezzogiorno.it,"Caro energia e taglio consumi, serve una strategia condivisa per tutelare imprese e famiglie"
+2026-12-04,europe,energy,stressed,0.0098,zazoom.it,Caro energia l'opposizione sulle barricate
+2026-12-04,europe,energy,stressed,0.0080,finanzen.net,"Marktbericht für Rohstoffe: Gaspreis, Goldpreis, Ölpreis & Co. aktuell"
+2026-12-04,europe,equity_markets,calm,-0.1003,finanzen.net,Handel in New York: NASDAQ 100 gibt zum Handelsstart nach
+2026-12-04,europe,equity_markets,calm,-0.0991,finanzen.net,Pluszeichen in New York: Dow Jones liegt zum Handelsstart im Plus
+2026-12-04,europe,equity_markets,calm,-0.0986,abcbourse.com,Saipem SpA : cours de l'action et cotation en bourse en direct
+2026-12-04,europe,equity_markets,stressed,0.1155,presse-citron.net,L'ascension folle d'Anthropic en Bourse : pourquoi 12 milliards$ vont déferler sur le créateur de Claude
+2026-12-04,europe,equity_markets,stressed,0.0909,quotidiano.net,"Victoria's Secret cade in Borsa: vendite deludenti nel periodo delle feste, il titolo perde il 28% · Quotidiano Nazionale"
+2026-12-04,europe,equity_markets,stressed,0.0758,larena.it,"Borsa: l'Europa debole con nuova caduta del tech, lente sul lavoro Usa"
+2026-12-04,europe,geopolitics,calm,-0.0858,ilpost.it,Al Senato Jensen Huang non ha avuto tregua
+2026-12-04,europe,geopolitics,calm,-0.0668,franceguyane.fr,"Deux ans après la chute d'Assad, des Syriens réfugiés au Liban attendent un hypothétique retour"
+2026-12-04,europe,geopolitics,calm,-0.0657,ilpost.it,Perché non si trova un delegato europeo per i negoziati per l'Ucraina
+2026-12-04,europe,geopolitics,stressed,0.1785,zazoom.it,C'è stato un incidente in una centrale nucleare in Russia
+2026-12-04,europe,geopolitics,stressed,0.1545,radiofrance.fr,Guerre en Ukraine : la destruction des bâtiments fait craindre une crise sanitaire liée à l'amiante
+2026-12-04,europe,geopolitics,stressed,0.1448,ledauphine.com,Guerre en Ukraine. Une attaque de drones fait quatre morts dans une zone contrôlée par la Russie
+2026-12-04,europe,growth_labor,calm,-0.1675,diariovasco.com,"Gipuzkoa lidera el crecimiento económico en una Euskadi cuyo PIB avanza un 2,2%, en línea con lo previsto"
+2026-12-04,europe,growth_labor,calm,-0.0924,aol.co.uk,UK inflation forecast to hit 4.5% next year but OECD's economic growth outlook upgraded
+2026-12-04,europe,growth_labor,calm,-0.0151,op-online.de,Höchste Arbeitslosigkeit in Hessen trotz Jobrekord: Das Paradox des Offenbacher Arbeitsmarkts
+2026-12-04,europe,growth_labor,stressed,0.1051,corriereadriatico.it,"Disoccupazione, bonus aggiuntivo Naspi: chi (e come) deve rinunciare per non dover restituire gli importi"
+2026-12-04,europe,growth_labor,stressed,0.0505,capital.fr,"«Si c'est trop cher, on aura une récession» : Michel-Edouard Leclerc alerte sur des hausses jusqu'à 12%"
+2026-12-04,europe,growth_labor,stressed,0.0356,finanzen.net,US-Wirtschaft baut Stellen ab - Arbeitslosenquote sinkt
+2026-12-04,europe,inflation,calm,-0.0189,linternaute.com,Procès Duterte à la CPI : Bilan de la première semaine
+2026-12-04,europe,inflation,calm,-0.0183,aol.co.uk,UK inflation forecast to hit 4.5% next year but OECD's economic growth outlook upgraded
+2026-12-04,europe,inflation,calm,-0.0051,lbc.co.uk,Inflation to surge to 4.5% next year but UK growth forecasts improve – OECD
+2026-12-04,europe,inflation,stressed,0.0904,aol.co.uk,Wagging school for free pools as scorching heat and cost-of-living crunch collide
+2026-12-04,europe,inflation,stressed,0.0428,opinione.it,Inflazione italiana: l'apparenza inganna
+2026-12-04,europe,inflation,stressed,0.0370,corriere.it,"Inflazione, in Italia è da record tra i Paesi Ocse (al 5,5%): perché è il doppio di quella tedesca?"
+2026-12-04,europe,monetary_policy,calm,-0.0560,diariosigloxxi.com,El Foro Económico Mundial nombra a Christine Lagarde presidenta de la organización
+2026-12-04,europe,monetary_policy,calm,-0.0381,op-online.de,EZB-Präsidentin Christine Lagarde führt künftig Weltwirtschaftsforum
+2026-12-04,europe,monetary_policy,calm,-0.0336,britainnews.net,Christine Lagarde elected chair of World Economic Forum
+2026-12-04,europe,monetary_policy,stressed,0.0780,currencynews.co.uk,British Pound to Euro Forecast: GBP Tests 1.20 as ECB Hike Doubts Grow
+2026-12-04,europe,monetary_policy,stressed,0.0253,bbc.com,"Surprise 6,000 fall in US jobs in November ahead of Fed rate decision"
+2026-12-04,europe,monetary_policy,stressed,-0.0069,braunschweiger-zeitung.de,Christine Lagarde: Neuer Job für scheidende EZB‑Chefin – Top-Posten in der Schweiz
+2026-12-04,europe,trade_tariffs,calm,-0.0407,merkur.de,Kanada drängt auf schnelle Einigung im Zollstreit mit Trump
+2026-12-04,europe,trade_tariffs,calm,-0.0304,topagrar.com,Europa schließt 22 Zuckerfabriken - Handelsabkommen mit Thailand sorgt für Unmut
+2026-12-04,europe,trade_tariffs,calm,-0.0129,finanzen.net,ROUNDUP: EU-Kommission will britische Zölle auf E-Autos abwenden
+2026-12-04,europe,trade_tariffs,stressed,0.0152,schwaebische-post.de,Trumps Zölle gescheitert: Nobelpreisträger rechnet ab
+2026-12-04,europe,trade_tariffs,stressed,0.0116,gea.de,EU-Kommission will britische Zölle auf E-Autos abwenden - Wirtschafts-Nachrichten - Reutlinger General-Anzeiger
+2026-12-04,europe,trade_tariffs,stressed,0.0069,theconstructionindex.co.uk,Chinese cherry pickers face import duty hit
+2026-12-04,us,energy,calm,-0.0529,kfyrtv.com,How to manage energy costs as North Dakota temperatures drop
+2026-12-04,us,energy,calm,-0.0286,rttnews.com,Oil Prices Fall As Ample Supply Outweighs Hormuz Risks
+2026-12-04,us,energy,calm,-0.0253,ksfa860.com,Texas Gas Prices Keep Falling Heading Into the Christmas Season
+2026-12-04,us,energy,stressed,0.0404,kval.com,"Wawa, Turkey Hill accused of using AI software to inflate gas prices in Pennsylvania, US"
+2026-12-04,us,energy,stressed,0.0323,41nbc.com,Trump signs permitting reform bill targeting energy costs and project delays
+2026-12-04,us,energy,stressed,0.0319,oilprice.com,Oil Prices Slide Despite Escalating Attacks on Gulf Energy Infrastructure
+2026-12-04,us,equity_markets,calm,-0.1316,rttnews.com,FTSE 100 Touches Record High
+2026-12-04,us,equity_markets,calm,-0.0790,aol.com,Anthropic Stock Hits a Record as It Gets Fast-Tracked Into the Nasdaq-100
+2026-12-04,us,equity_markets,calm,-0.0606,247wallst.com,FTSE 100 Opens Higher While DAX and CAC 40 Slip Into the Red
+2026-12-04,us,equity_markets,stressed,0.1538,dailymail.com,Big Tech's $4.5 trillion dirty debt secret is a ticking time bomb that could trigger the next Wall Street meltdown
+2026-12-04,us,equity_markets,stressed,0.1165,aol.com,"OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble"
+2026-12-04,us,equity_markets,stressed,0.1045,gdnonline.com,International Business: US stocks slip on Nvidia filing delay
+2026-12-04,us,geopolitics,calm,-0.0794,wn.com,Rubio says Russia not serious about Ukraine peace deal
+2026-12-04,us,geopolitics,calm,-0.0287,euronews.com,"Litauen: Kein EU-Urlaub für Russen, solange Putin Krieg führt"
+2026-12-04,us,geopolitics,calm,-0.0284,wn.com,Eisenkot on cusp of new Israeli government after torpedo attempt backfires
+2026-12-04,us,geopolitics,stressed,0.1611,idahopress.com,Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO
+2026-12-04,us,geopolitics,stressed,0.1586,breitbart.com,Five Killed In Gunpowder Explosion at Russian Nuclear Weapons Center
+2026-12-04,us,geopolitics,stressed,0.1526,phoenixherald.com,Russian strikes kill civilians and damage Kyiv landmarks
+2026-12-04,us,growth_labor,calm,-0.1127,statepress.com,Arizona could see major economic growth with improved rates of postsecondary education
+2026-12-04,us,growth_labor,calm,-0.1046,bostonherald.com,Trump says Federal Reserve chair Warsh reached out to praise economic growth
+2026-12-04,us,growth_labor,calm,-0.0288,wcbm.com,Nigerian National Gets 25 Months for Cross-Country Unemployment Fraud Scheme
+2026-12-04,us,growth_labor,stressed,0.1275,darkhorizons.com,Skydance Plans Big Layoffs At Warners
+2026-12-04,us,growth_labor,stressed,0.1227,awfulannouncing.com,Skydance reportedly preparing for massive layoffs
+2026-12-04,us,growth_labor,stressed,0.1101,investmentwatchblog.com,Carney's first year delivers worst economic growth for a Canadian PM since 1963. Conservatives reject his major-projects bill.
+2026-12-04,us,inflation,calm,-0.0558,mercurynews.com,Federal Reserve to update interest rate policy amid inflation reports
+2026-12-04,us,inflation,calm,-0.0296,caribbeanherald.com,"RBI MPC to announce policy decision today amid inflation concerns, strong growth"
+2026-12-04,us,inflation,calm,-0.0287,econotimes.com,Indian Shares Recover as RBI Lifts Repo Rate to 6% After Inflation Hits 6.1%
+2026-12-04,us,inflation,stressed,0.0427,bignewsnetwork.com,Italy records largest rise in inflation among OECD countries
+2026-12-04,us,inflation,stressed,0.0236,floridastatesman.com,India hikes interest rates to control stubborn inflation
+2026-12-04,us,inflation,stressed,0.0198,rttnews.com,Philippine Inflation Moderates More Than Forecast
+2026-12-04,us,monetary_policy,calm,-0.0487,newyorkstatesman.com,"Price stability paramount, rate cuts off the table for now: RBI Governor Sanjay Malhotra"
+2026-12-04,us,monetary_policy,calm,-0.0346,euronews.com,Christine Lagarde elected as head of World Economic Forum
+2026-12-04,us,monetary_policy,calm,-0.0336,bignewsnetwork.com,Christine Lagarde elected chair of World Economic Forum
+2026-12-04,us,monetary_policy,stressed,0.0978,econotimes.com,Markets Price 94.6% Chance of a 25-Basis-Point Fed Hike Dec. 9
+2026-12-04,us,monetary_policy,stressed,0.0680,rttnews.com,India Central Bank Surprises With 50 Bps Rate Hike As Inflation Strengthens
+2026-12-04,us,monetary_policy,stressed,0.0665,247wallst.com,"Can Crypto Withstand Higher Interest Rates? What Another Fed Rate Hike Could Mean for Bitcoin, Ethereum and XRP"
+2026-12-04,us,trade_tariffs,calm,-0.0735,abc7amarillo.com,"Top 5 moments: Lawmakers press Huang on export controls, affairs and succession plans"
+2026-12-04,us,trade_tariffs,calm,-0.0400,wvtm13.com,Nvidia hearing puts AI chip export controls in the spotlight
+2026-12-04,us,trade_tariffs,calm,-0.0072,kotatv.com,Barrasso Calls for Stronger Tech Export Controls
+2026-12-04,us,trade_tariffs,stressed,0.0471,politico.eu,'Exceptionally unwise': Dutch PM slams US bill on chip export controls – POLITICO
+2026-12-04,us,trade_tariffs,stressed,0.0232,caribbeanherald.com,India among countries concerned over Chinese inputs bypassing US tariffs: US Trade Representative Jamieson Greer
+2026-12-04,us,trade_tariffs,stressed,-0.0072,kotatv.com,Barrasso Calls for Stronger Tech Export Controls
