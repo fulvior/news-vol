@@ -5437,3 +5437,85 @@ date,region,topic,kind,tone,source,title
 2026-12-07,us,trade_tariffs,calm,0.1324,radaronline.com,GOP Senator Threatens to Strip Howard Lutnick's Export Control Power
 2026-12-07,us,trade_tariffs,stressed,0.1324,radaronline.com,GOP Senator Threatens to Strip Howard Lutnick's Export Control Power
 2026-12-07,us,trade_tariffs,stressed,0.0282,wcbm.com,'More Zeal Than Wisdom': GOP Senator Presses Howard Lutnick on Nvidia Export Controls
+2026-12-08,europe,energy,calm,-0.0131,zazoom.it,"Bollette governo a caccia dei 2,5 miliardi di euro Tempi lunghi per il decreto"
+2026-12-08,europe,energy,calm,-0.0081,infooggi.it,Prezzo del gas europeo verso 76 euro e spread Btp Bund in calo a 98 punti
+2026-12-08,europe,energy,calm,0.0016,finanzen.net,Darum zeigen sich die Ölpreise wenig verändert - Angebotsüberschuss für 2027 erwartet
+2026-12-08,europe,energy,stressed,0.0489,come-on.de,"Spritpreise 2026: Rekorde, 12-Uhr-Regel und Tankrabatt im Rückblick"
+2026-12-08,europe,energy,stressed,0.0182,soester-anzeiger.de,Atomausstieg: Eon-Atomchef kritisiert Habeck wegen Strompreisen
+2026-12-08,europe,energy,stressed,0.0033,corrieredibologna.corriere.it,Maila Micheli: «Costretta a prostituirmi da mia madre. Racconto la storia di un'infanzia manipolata. Avrei voluto descrivere le cose nude e crude ma ancora oggi non ci riesco»
+2026-12-08,europe,equity_markets,calm,-0.1514,wallstreet-online.de,Aktien Frankfurt Eröffnung: DAX nimmt erneut Kurs auf 26 000 Punkte – Branchenrotation hält an | wallstreetONLINE
+2026-12-08,europe,equity_markets,calm,-0.1511,finanzen.net,Freundlicher Handel in New York: NASDAQ Composite beginnt Dienstagssitzung mit Gewinnen
+2026-12-08,europe,equity_markets,calm,-0.1333,finanzen.net,Aktien New York Ausblick: Positiver Auftakt erwartet - Nasdaq-Erholungsversuch
+2026-12-08,europe,equity_markets,stressed,0.0027,finanzen.net,ROUNDUP/Aktien Europa Schluss: Leichte Verluste wegen schwächelnder US-Börsen
+2026-12-08,europe,equity_markets,stressed,-0.0098,ilsole24ore.com,"Borsa: Europa alle prese con le turbolenze tech, Milano chiude a -0,2%"
+2026-12-08,europe,equity_markets,stressed,-0.0110,finanznachrichten.de,Bernecker daily: DAX 25.901 seitwärts | Eli Lilly | Coreweave | Comcast | Adobe | Wolters Kluwer | Glencore
+2026-12-08,europe,geopolitics,calm,-0.0969,franceguyane.fr,"Israël : Eisenkot se rapproche d'un accord avec les ultra-orthodoxes, malgré la grogne dans ses rangs"
+2026-12-08,europe,geopolitics,calm,-0.0916,iltempo.it,"Israele, ultraortodossi verso l'accordo di governo con Eisenkot. Sì del rabbino Lando"
+2026-12-08,europe,geopolitics,calm,-0.0857,dna.fr,"Israël. Soutien des partis arabes, négociations avec les ultra-orthodoxes... Le pari audacieux de Gadi Eisenkot"
+2026-12-08,europe,geopolitics,stressed,0.1795,ilgazzettino.it,"Russia, voli a rischio attacchi ai Gps: allarme guerra ibrida. «Jamming e spoofing, in cabina dobbiamo essere pronti: ecco le zone più pericolose»"
+2026-12-08,europe,geopolitics,stressed,0.1562,franceinfo.fr,"""On se prépare tous au pire des scénarios"" : en Lituanie, la population s'organise face à la menace russe"
+2026-12-08,europe,geopolitics,stressed,0.1171,zazoom.it,Guerra in Ucraina Mosca avverte Londra e Berlino | Un attacco al nostro Paese sarebbe l'ultimo della vostra storia
+2026-12-08,europe,growth_labor,calm,-0.0906,finanznachrichten.de,BAK Economics erhöht Prognose für Wirtschaftswachstum in 2027
+2026-12-08,europe,growth_labor,calm,-0.0381,finanznachrichten.de,Raiffeisen erwartet Zinswende noch im Dezember - Moderates BIP-Wachstum 2027
+2026-12-08,europe,growth_labor,calm,-0.0066,spiegel.de,Konjunktur: Deutsche Wirtschaft mit wenig Zuversicht ins neue Jahr
+2026-12-08,europe,growth_labor,stressed,0.0417,finanznachrichten.de,"ÜBERBLICK am Mittag/Konjunktur, Zentralbanken, Politik"
+2026-12-08,europe,growth_labor,stressed,0.0236,rhein-zeitung.de,Konjunkturerwartung: Ifo: Unternehmen gehen mit wenig Zuversicht ins Jahr 2027
+2026-12-08,europe,growth_labor,stressed,0.0024,rhein-zeitung.de,Konjunktur: Iran-Krieg treibt Umsatz der Chemie hoch – Produktion sinkt
+2026-12-08,europe,inflation,calm,-0.0155,ladepeche.fr,"Retraites : indexation des pensions sur l'inflation, abattement fiscal… ce qui devrait changer pour les retraités en 2027"
+2026-12-08,europe,inflation,calm,-0.0118,economiafinanzas.com,"El INDEC publicará el IPC de noviembre el 15 de diciembre tras el 2,2% de octubre, con las consultoras anticipando menos del 2%"
+2026-12-08,europe,inflation,calm,-0.0045,boursorama.com,"Russie : Ukraine, Donald Trump, inflation... les points à surveiller lors de la conférence de presse annuelle de Vladimir Poutine - 08/12/2026 à 16:25"
+2026-12-08,europe,inflation,stressed,0.0683,theguardian.com,"Pigeon hair, rust and beans: Pinterest predictions suggest no end to cost-of-living crisis in 2027"
+2026-12-08,europe,inflation,stressed,0.0177,eveshamjournal.co.uk,Christmas dinner to cost 3.3% more than last year as grocery inflation jumps
+2026-12-08,europe,inflation,stressed,0.0154,manxradio.com,Cost of living or health? The changing pub scene on the Isle of Man
+2026-12-08,europe,monetary_policy,calm,-0.0390,deutschlandfunk.de,Neuer EZB-Präsident - Volkswirt Heinemann begrüßt Berufung von Hernandez de Cos
+2026-12-08,europe,monetary_policy,calm,-0.0359,finanznachrichten.de,Raiffeisen erwartet Zinswende noch im Dezember - Moderates BIP-Wachstum 2027
+2026-12-08,europe,monetary_policy,calm,-0.0306,deraktionaer.de,Gold: Die Zentralbanken kaufen weiter
+2026-12-08,europe,monetary_policy,stressed,0.0218,sassarinotizie.com,"Giorgetti: ""14 miliardi in più per gli italiani con l'aumento dei tassi"". Allarme su debito, energia e bolla tech"
+2026-12-08,europe,monetary_policy,stressed,0.0211,britainnews.net,"The Federal Reserve Meets This Week: What Another Rate Decision Could Mean for Savers With $50,000"
+2026-12-08,europe,monetary_policy,stressed,0.0136,boursorama.com,"Wall Street ouvre en légère hausse, rebond de la ""tech"" avant la Fed - 08/12/2026 à 15:52"
+2026-12-08,europe,trade_tariffs,calm,-0.0076,4ni.co.uk,"Click Energy To Raise Electricity Tariff By 12.5% | Northern Ireland News, 08/12/2026"
+2026-12-08,europe,trade_tariffs,stressed,-0.0076,4ni.co.uk,"Click Energy To Raise Electricity Tariff By 12.5% | Northern Ireland News, 08/12/2026"
+2026-12-08,us,banking_stress,calm,0.1122,dailymail.com,AI crash warning: Burnham's economics guru says tech boom has echoes of 2008 credit crunch
+2026-12-08,us,banking_stress,stressed,0.1122,dailymail.com,AI crash warning: Burnham's economics guru says tech boom has echoes of 2008 credit crunch
+2026-12-08,us,energy,calm,-0.0840,thebrunswicknews.com,Gas prices remain comparatively low in Georgia
+2026-12-08,us,energy,calm,-0.0544,wjla.com,Average gasoline prices in Virginia have fallen in the last week: GasBuddy
+2026-12-08,us,energy,calm,-0.0412,knoe.com,Louisiana gas prices fall despite ongoing overseas conflict
+2026-12-08,us,energy,stressed,0.0421,vindy.com,Regional gas prices swing upward - The Vindicator
+2026-12-08,us,energy,stressed,0.0244,zerohedge.com,Energy Sector Power Roundtable: Where Are Oil Prices Headed?
+2026-12-08,us,energy,stressed,0.0230,oilprice.com,Brent Crude Slips Below $90 as Traders Shrug Off Tanker Attacks
+2026-12-08,us,equity_markets,calm,-0.1247,wwd.com,Wall Street Sees Positive Vibes at Steve Madden
+2026-12-08,us,equity_markets,calm,-0.1187,bignewsnetwork.com,Wall Street rebounds Tuesday with across-the-board gains
+2026-12-08,us,equity_markets,calm,-0.1181,sanantoniopost.com,"US markets trade higher; Dow, Nasdaq and S&P 500 gain, technology stocks lead advances"
+2026-12-08,us,equity_markets,stressed,0.1242,insidermonkey.com,What Salesforce's $50 Billion Buyback Told Jim Cramer About the Sell-Off
+2026-12-08,us,equity_markets,stressed,0.0903,fool.com,Wall Street Just Witnessed One of the Rarest Stock Market Phenomena Since 1990. Here's What It Could Mean for Investors.
+2026-12-08,us,equity_markets,stressed,0.0769,eurasiareview.com,A Stock Market Crash: The Quickest Route To Affordability - OpEd
+2026-12-08,us,geopolitics,calm,-0.0910,laopinion.com,Nancy Pelosi se despide del Congreso tras casi 40 años de poder y una guerra política con Trump
+2026-12-08,us,geopolitics,calm,-0.0617,advocate.com,DOJ lawyer says he doesn't think trans troops are dishonest
+2026-12-08,us,geopolitics,calm,-0.0495,foxnews.com,Iran clerics endorse Mojtaba Khamenei as marja amid war with US and Israel
+2026-12-08,us,geopolitics,stressed,0.2055,breitbart.com,Russian Airstrikes in Ukraine's Zaporizhzhia Wound Dozens
+2026-12-08,us,geopolitics,stressed,0.1540,foxnews.com,Russia is arming North Korea's nuclear arsenal — America's missile defense must be ready
+2026-12-08,us,geopolitics,stressed,0.1515,laosnews.net,"Three security personnel killed, four injured in overnight Pakistani airstrike in Afghanistan's Nimroz"
+2026-12-08,us,growth_labor,calm,-0.0645,euronews.com,"Japon : le PIB révisé montre une contraction de 0,2 % au 3e trimestre"
+2026-12-08,us,growth_labor,calm,-0.0474,news8000.com,Wisconsin outdoor recreation industry contributes $12.3B to state GDP in 2025
+2026-12-08,us,growth_labor,calm,0.0036,euronews.com,"Giappone, Pil rivisto: economia in calo dello 0,2% nel terzo trimestre"
+2026-12-08,us,growth_labor,stressed,0.1149,aljazeera.com,"Australia's business conditions plummet amid recession fears, survey finds | Business and Economy News"
+2026-12-08,us,growth_labor,stressed,0.0783,tribstar.com,Morton Marcus: Hoosier GDP: Going Down Passively
+2026-12-08,us,growth_labor,stressed,0.0370,baltimorestar.com,"US hiring stalls in surprise job loss, but unemployment dips to 4%"
+2026-12-08,us,inflation,calm,-0.0317,breitbart.com,Inflation Expectations Fall as Spending Outlook Strengthens
+2026-12-08,us,inflation,calm,-0.0257,seekingalpha.com,Australia's RBA holds rates steady as inflation clouds outlook (EWA:NYSEARCA)
+2026-12-08,us,inflation,calm,-0.0103,breitbart.com,Iranian Truckers Persist as Strike Enters Third Week and Inflation Rises
+2026-12-08,us,inflation,stressed,0.0503,diariolasamericas.com,"Crimen organizado e inflación encabezan los riesgos para América Latina, según nuevo informe"
+2026-12-08,us,inflation,stressed,0.0460,zerohedge.com,"Goldman's Privorotsky Warns AI Is Turning ""Wildly Disinflationary"", Receive Rates No Matter What Warsh Does..."
+2026-12-08,us,inflation,stressed,0.0366,rockymounttelegram.com,World Bank downgrades forecast as war and inflation drag on Myanmar's fragile economy
+2026-12-08,us,monetary_policy,calm,-0.0797,koat.com,President Trump wants the Fed to cut interest rates
+2026-12-08,us,monetary_policy,calm,-0.0753,ksby.com,Fed poised to raise interest rates despite Trump's demands for cuts
+2026-12-08,us,monetary_policy,calm,-0.0566,wowt.com,Nebraska Medicaid rate cuts could affect child therapy access at Omaha nonprofit
+2026-12-08,us,monetary_policy,stressed,0.0799,cnbc.com,Why bonds may be the market's safest bet as the Fed hikes rates again
+2026-12-08,us,monetary_policy,stressed,0.0788,247wallst.com,"Simplify Interest Rate Hedge ETF (PFIX) Stock Price, News & Analysis"
+2026-12-08,us,monetary_policy,stressed,0.0638,fool.com,"Stock Market Midday, Dec. 8: Tesla Extends 10% Rout as Nasdaq Struggles Ahead of Fed Decision"
+2026-12-08,us,trade_tariffs,calm,-0.0477,wsls.com,"Schumer says Democrats will launch majority with bills on stock trading, healthcare and tariffs"
+2026-12-08,us,trade_tariffs,calm,-0.0279,nvdaily.com,"Schumer tells AP Democratic majority will start with bills on stock trading, healthcare and tariffs"
+2026-12-08,us,trade_tariffs,calm,0.0052,yahoo.com,Trump administration moves to cut military ties with Canada as 50% auto tariffs loom
+2026-12-08,us,trade_tariffs,stressed,0.0976,wwd.com,Retailers Face Earnings Risks Amid Proposed 2027 Tariffs
+2026-12-08,us,trade_tariffs,stressed,0.0256,breitbart.com,GOP Sen. Lankford: Need to Fix 'Case-by-Case Piece' of Chip Export Controls
+2026-12-08,us,trade_tariffs,stressed,0.0122,diariolibre.com,Aranceles Trump y salario mínimo en agenda de Chuck Schumer
