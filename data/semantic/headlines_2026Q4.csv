@@ -5605,3 +5605,89 @@ date,region,topic,kind,tone,source,title
 2026-12-09,us,trade_tariffs,stressed,0.1124,realclearpolitics.com,Tariffs Will Leave the Solar Industry With a Nasty Burn
 2026-12-09,us,trade_tariffs,stressed,0.0649,grenadachronicle.com,EU's trade 'kill switch': A deterrent or a step towards a trade war? - Grenada Chronicle – Daily Grenada And Caribbean News
 2026-12-09,us,trade_tariffs,stressed,0.0466,fortune.com,"CBO: US Treasury ran a deficit of $588 billion in October, November, tariffs don't cover interest"
+2026-12-10,europe,energy,calm,-0.0378,wallstreet-online.de,Ölpreise weiter wenig verändert
+2026-12-10,europe,energy,calm,-0.0364,ilrestodelcarlino.it,Tredicesime in arrivo ma tra bollette e tasse solo il 9% resterà per regali e cene
+2026-12-10,europe,energy,calm,-0.0331,imgpress.it,"Decreto Bollette, le tempi sui risparmi per famiglie e imprese"
+2026-12-10,europe,energy,stressed,0.0337,londonlovesbusiness.com,Oil price retreat eases inflation fears but Nvidia faces shareholder revolt
+2026-12-10,europe,energy,stressed,0.0317,onvista.de,"EQS-News: OPEC Fund genehmigt Rekordfinanzierung in Höhe von 1,85 Milliarden US-Dollar im vierten Quartal"
+2026-12-10,europe,energy,stressed,0.0220,abcbourse.com,"Le OPEC Fund approuve plus de 1,85 milliard de dollars de financements au T4"
+2026-12-10,europe,equity_markets,calm,-0.0841,abcbourse.com,Starcore International Mines Ltd : cours de l'action et cotation en bourse en direct
+2026-12-10,europe,equity_markets,calm,-0.0826,abcbourse.com,Nordic Mining ASA : cours de l'action et cotation en bourse en direct
+2026-12-10,europe,equity_markets,calm,-0.0762,deraktionaer.de,DAX scheitert am Härtetest – Munich Re mit neuem Ziel
+2026-12-10,europe,equity_markets,stressed,0.0894,tradingsat.com,"Birkenstock perd pied à Wall Street, les prévisions déçoivent le marché"
+2026-12-10,europe,equity_markets,stressed,0.0866,easybourse.com,Les Bourses européennes digèrent mal les projections de la Fed
+2026-12-10,europe,equity_markets,stressed,0.0827,tradingsat.com,Trop de Birk' en stock? Les invendus de son célèbre sabot s'accumulent aux États-Unis et Birkenstock plonge de 22% à Wall Street
+2026-12-10,europe,geopolitics,calm,-0.1262,ansa.it,"Von der Leyen si congratula con Eisenkot, 'ora rilanciare relazioni tra Ue e Israele' - Medio Oriente"
+2026-12-10,europe,geopolitics,calm,-0.0985,n-tv.de,Rahmenwerk beschlossen: EU erzielt Einigung für schnellere Verlegung militärischer Truppen von Staat zu Staat
+2026-12-10,europe,geopolitics,calm,-0.0953,ansa.it,"Manca l'intesa su Kiev, non c'è la risoluzione unitaria del centrosinistra - Notizie"
+2026-12-10,europe,geopolitics,stressed,0.1578,negocios.com,Putin lanza una amenaza global: responderá a los ataques contra buques rusos
+2026-12-10,europe,geopolitics,stressed,0.1433,agoravox.fr,"« Frauder, c'est voyager sur le dos des autres » : quand une affiche ferroviaire raconte une guerre entre les générations"
+2026-12-10,europe,geopolitics,stressed,0.1419,hispanidad.com,"Putin presume de arsenal nuclear, amenaza con reforzar Kaliningrado y da por inevitable la conquista de todo Donetsk"
+2026-12-10,europe,growth_labor,calm,-0.0783,cronicadecantabria.com,El sector cerámico aportó más de 5.600 millones al PIB español en 2025 y generó más de 79.100 empleos
+2026-12-10,europe,growth_labor,calm,-0.0419,ilgiorno.it,"Nel Canton Ticino aumenta la disoccupazione: ""Prelievo a carico dei frontalieri per sostenere l'economia locale"""
+2026-12-10,europe,growth_labor,calm,-0.0291,ilgiornale.it,Mundys porta 30 miliardi di Pil a tre Paesi dell'Unione europea
+2026-12-10,europe,growth_labor,stressed,0.0290,parisguardian.com,"US market correction seen as pause in bull run, recession not inevitable: Report"
+2026-12-10,europe,growth_labor,stressed,0.0120,zazoom.it,"Nel 2025 il fisco italiano sale al 43,1% del Pil | quarto posto nell'OCSE"
+2026-12-10,europe,growth_labor,stressed,-0.0271,lavanguardia.com,"Mundys aporta 28.800 millones de euros al PIB de Italia, Francia y España mientras reduce sus emisiones directas de dióxido de carbono"
+2026-12-10,europe,inflation,calm,-0.0284,wlz-online.de,Fed hebt Leitzins im Kampf gegen Inflation abermals an
+2026-12-10,europe,inflation,calm,-0.0271,ilrestodelcarlino.it,"Borsa: l'Europa si conferma in calo dopo la Fed, lente su inflazione Usa"
+2026-12-10,europe,inflation,calm,-0.0263,ansa.it,"Borsa: l'Europa resta debole dopo l'inflazione Usa, Milano -0,6% - Notizie"
+2026-12-10,europe,inflation,stressed,0.0338,actionforex.com,"US CPI Falls as Gasoline Prices Plunge, but Annual Core Inflation Climbs to 2.9%"
+2026-12-10,europe,inflation,stressed,0.0289,proplanta.de,Anstieg der Inflation in 2027 - Trendwende bleibt aus
+2026-12-10,europe,inflation,stressed,0.0227,ilpost.it,Secondo Trump l'inflazione non esiste
+2026-12-10,europe,monetary_policy,calm,-0.0593,dw.com,Milei promulga la reforma del Banco Central de Argentina
+2026-12-10,europe,monetary_policy,calm,-0.0497,finanzen.net,Fed setzt Zinserhöhungen fort
+2026-12-10,europe,monetary_policy,calm,-0.0406,wlz-online.de,Fed hebt Leitzins im Kampf gegen Inflation abermals an
+2026-12-10,europe,monetary_policy,stressed,0.0743,aol.co.uk,FTSE 100 slides as US Federal Reserve tees up further rate hikes
+2026-12-10,europe,monetary_policy,stressed,0.0593,milanofinanza.it,Perché la Fed manda a gambe all'aria i mercati anche se ha alzato i tassi come da attese
+2026-12-10,europe,monetary_policy,stressed,0.0516,deraktionaer.de,Vonovia: Neue Zinsrisiken – wie gefährlich ist der Fed-Ausblick?
+2026-12-10,europe,trade_tariffs,calm,-0.0834,londonlovesbusiness.com,Three quarters agree with UK adding tariffs to Chinese cars - London Business News
+2026-12-10,europe,trade_tariffs,calm,-0.0374,finanznachrichten.de,Masdar secures $0.02485/kWh tariff for Dubai solar-plus-storage project
+2026-12-10,europe,trade_tariffs,calm,-0.0272,ibtimes.co.uk,FBI Chief Kash Patel Bought Up to $250K in Chip Fund on Day Trump's Tariff Pause Sent It Soaring 55%
+2026-12-10,europe,trade_tariffs,stressed,0.0073,gea.de,Trump: Werden Pause im Handelsstreit mit China verlängern - Wirtschafts-Nachrichten - Reutlinger General-Anzeiger
+2026-12-10,europe,trade_tariffs,stressed,0.0010,rhein-zeitung.de,Zollstreit: Trump: Werden Pause im Handelsstreit mit China verlängern
+2026-12-10,europe,trade_tariffs,stressed,-0.0062,shz.de,Trump: Werden Pause im Handelsstreit mit China verlängern
+2026-12-10,us,banking_stress,calm,0.1195,insurancejournal.com,"AI Debt Boom Raises Risk of Financial Contagion, Fitch Warns"
+2026-12-10,us,banking_stress,stressed,0.1195,insurancejournal.com,"AI Debt Boom Raises Risk of Financial Contagion, Fitch Warns"
+2026-12-10,us,energy,calm,-0.0519,akronnewsreporter.com,Inflation stayed high last month even as gas prices fell
+2026-12-10,us,energy,calm,-0.0504,netscape.com,Inflation likely stayed high last month even as gas prices fell
+2026-12-10,us,energy,calm,-0.0456,kait8.com,Arkansas average gas price falls 12 cents to $2.95 a gallon
+2026-12-10,us,energy,stressed,0.0476,thebeatofthecapital.com,Belzoni residents upset about high gas prices
+2026-12-10,us,energy,stressed,0.0396,rttnews.com,Crude Oil Slips As Investors Weigh Hormuz Attacks Against U.S. Protection Claims
+2026-12-10,us,energy,stressed,0.0060,wisconsinagconnection.com,Global Oil Supply Growth May Lower Energy Costs | Wisconsin Ag Connection
+2026-12-10,us,equity_markets,calm,-0.0632,rttnews.com,China Stock Market May Tick Higher On Thursday
+2026-12-10,us,equity_markets,calm,-0.0498,californiatelegraph.com,"Nixxy, Inc. Regains Full Nasdaq Compliance with Minimum Bid Price Requirement"
+2026-12-10,us,equity_markets,calm,-0.0435,greenevillesun.com,Financial Markets Wall Street
+2026-12-10,us,equity_markets,stressed,0.1214,aol.com,Oracle's AI spending spree has Wall Street pricing its debt like junk: Chart of the Day
+2026-12-10,us,equity_markets,stressed,0.1160,wccbcharlotte.com,US stocks fall following the latest reminder that inflation remains too high for most people
+2026-12-10,us,equity_markets,stressed,0.1046,rttnews.com,"Canadian Stocks Plummet Amid Sell-off In Materials, IT Sectors"
+2026-12-10,us,geopolitics,calm,-0.1044,teletica.com,UE alcanza acuerdo para acelerar la movilidad de sus tropas
+2026-12-10,us,geopolitics,calm,-0.0781,wjct.org,"Marco Rubio addresses Ukraine, Iran and China in end-of-year press conference"
+2026-12-10,us,geopolitics,calm,-0.0744,foxnews.com,Rubio declines to rule out withdrawing US troops from Europe over funding
+2026-12-10,us,geopolitics,stressed,0.2173,wn.com,Australia fears China tested missile for 'weapon of mass destruction'
+2026-12-10,us,geopolitics,stressed,0.1872,bnonews.com,"8 killed, dozens injured in Ukrainian missile and drone attack in southern Russia"
+2026-12-10,us,geopolitics,stressed,0.1580,stripes.com,Russian jamming threat raises concerns over NATO's wartime communications
+2026-12-10,us,growth_labor,calm,0.0083,chicagotribune.com,Gov. Pritzker: Illinois working to protect payroll amid system outage
+2026-12-10,us,growth_labor,calm,0.0086,staradvertiser.com,Cyber incidents hit state jobless portals; Hawaii unaffected
+2026-12-10,us,growth_labor,calm,0.0140,reporterherald.com,"US jobless claims tick up to 193,000 but layoffs remain rare"
+2026-12-10,us,growth_labor,stressed,0.1067,elfinancierocr.com,"Tipo de cambio, jornadas excepcionales y despidos: las preocupaciones que inquietan al sector exportador"
+2026-12-10,us,growth_labor,stressed,0.1018,wdtimes.com,"Cyberattacks hit at least 17 states' unemployment systems, prompting 7 to take portals offline, AP source says | National"
+2026-12-10,us,growth_labor,stressed,0.1010,aol.com,At least 17 states' unemployment systems victim of AI attacks as multiple are taken offline
+2026-12-10,us,inflation,calm,-0.0530,aol.com,Lower gasoline prices likely provided some relief from US inflation in November
+2026-12-10,us,inflation,calm,-0.0358,laopinion.com,Inflación en EE.UU. llega al 3.7% pese a baja en noviembre
+2026-12-10,us,inflation,calm,-0.0234,ohiostandard.com,Inflation Holds at 3.7% After the Fed Raises Interest Rates - What Savers and Investors Should Expect in 2027
+2026-12-10,us,inflation,stressed,0.0533,wtop.com,"The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high – WTOP News"
+2026-12-10,us,inflation,stressed,0.0437,wfmj.com,"Dow drops 1,000 points following the latest reminder that inflation remains too high"
+2026-12-10,us,inflation,stressed,0.0396,wccbcharlotte.com,US stocks fall following the latest reminder that inflation remains too high for most people
+2026-12-10,us,monetary_policy,calm,-0.0856,dailyherald.com,Batavia City Council OKs utility rate hikes
+2026-12-10,us,monetary_policy,calm,-0.0708,rttnews.com,Swiss Central Bank Keeps Rate Unchanged
+2026-12-10,us,monetary_policy,calm,-0.0519,powelltribune.com,National group set to acquire Powell Ace
+2026-12-10,us,monetary_policy,stressed,0.1084,247wallst.com,S&P 500 Drops 210 Points as Rate Hike and AI Fears Hit Every Major Index
+2026-12-10,us,monetary_policy,stressed,0.0927,wptf.com,THE CLOSING BELL: Wall Street swings sharply on worries about interest rates but ends nearly exactly where it began
+2026-12-10,us,monetary_policy,stressed,0.0895,whbl.com,Fed rate hike exposes Trump's dimming influence over US central bank
+2026-12-10,us,trade_tariffs,calm,-0.1098,iheart.com,President To Extend Trade Truce With China
+2026-12-10,us,trade_tariffs,calm,-0.0970,iheart.com,President To Extend Trade Truce With China | News Talk 1090 WKBZ-AM
+2026-12-10,us,trade_tariffs,calm,-0.0562,bostonglobe.com,Trump says US and China will extend trade truce
+2026-12-10,us,trade_tariffs,stressed,0.0777,tomshardware.com,"Nvidia smuggling whistleblower claims they were fired by Supermicro a month after raising export control concerns — former sales director was fired because of subpar performance, company claims"
+2026-12-10,us,trade_tariffs,stressed,0.0687,econotimes.com,Nvidia scandal bolsters push for tighter US chip export controls
+2026-12-10,us,trade_tariffs,stressed,0.0110,aol.com,Trump moves to ban Canada from US contracts as trade deal drags on
