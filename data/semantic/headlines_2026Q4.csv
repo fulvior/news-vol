@@ -6099,3 +6099,87 @@ date,region,topic,kind,tone,source,title
 2026-12-15,us,trade_tariffs,stressed,0.0915,bangordailynews.com,Carney rules out a bad trade deal with Trump and warns of an AI crisis at G20 summit
 2026-12-15,us,trade_tariffs,stressed,0.0910,advocate-news.com,"Carney rules out a bad trade deal with Trump, warns of an AI crisis"
 2026-12-15,us,trade_tariffs,stressed,0.0804,rttnews.com,"Canadian Stocks Slide Amid Renewed U.S.-Iran War Concerns, Canada-U.S. Trade Deal Impasse"
+2026-12-16,europe,energy,calm,-0.0550,leparisien.fr,Prix des carburants dans le Val-d'Oise : voici les stations les moins chères ce mercredi 16 décembre
+2026-12-16,europe,energy,calm,-0.0276,quotidiano.net,"Inflazione, lieve frenata al 5,4%: rallenta il carrello della spesa, ma pesa il caro energia"
+2026-12-16,europe,energy,calm,0.0040,kilburntimes.co.uk,Inflation unexpectedly holds at 3.6% after petrol prices ease
+2026-12-16,europe,energy,stressed,0.0322,heraldscotland.com,UK inflation holds at 3.6% as fuel prices offset food rises
+2026-12-16,europe,energy,stressed,0.0305,castedduonline.it,"Cagliari, la folle corsa dei prezzi non si ferma: aumenta ancora la spesa per le famiglie, volano le bollette"
+2026-12-16,europe,energy,stressed,0.0106,merkur.de,Spritpreise: Warum Tanken trotz sinkender Ölpreise teuer bleibt
+2026-12-16,europe,equity_markets,calm,-0.1899,finanzen.net,Freundlicher Handel: NASDAQ Composite notiert schlussendlich im Plus
+2026-12-16,europe,equity_markets,calm,-0.1269,finanznachrichten.de,DAX - Bullen sammeln Kraft für die Trendfortsetzung
+2026-12-16,europe,equity_markets,calm,-0.1058,finanznachrichten.de,MÄRKTE ASIEN/Leichter - Börsen schließen aber deutlich über Tagestiefs
+2026-12-16,europe,equity_markets,stressed,0.0878,finanznachrichten.de,Aktienmärkte: Aus dem KI-Ausverkauf wird ein globaler Börsenabsturz
+2026-12-16,europe,equity_markets,stressed,0.0748,abcbourse.com,"L'Europe attendue en recul, le Dow Jones et le Nasdaq tombent dans le rouge pour 2026"
+2026-12-16,europe,equity_markets,stressed,0.0718,lastampa.it,Brunello Cucinelli perde l'8% in Borsa dopo l'attacco hacker Turi Giovanni
+2026-12-16,europe,geopolitics,calm,-0.1325,suedtirolnews.it,Ukraine und Russland setzen Gefangenenaustausch fort
+2026-12-16,europe,geopolitics,calm,-0.1129,lavanguardia.com,Trump concluye en el G-20 que Putin quiere la paz y Zelenski no
+2026-12-16,europe,geopolitics,calm,-0.0915,borsaitaliana.it,"Ue-India: firmato l'accordo di libero scambio, scommessa contro le guerre dei dazi -2-"
+2026-12-16,europe,geopolitics,stressed,0.1796,parisguardian.com,Political warfare: Inside Russian hybrid attacks in Europe
+2026-12-16,europe,geopolitics,stressed,0.1696,independent.co.uk,Crew killed in Black Sea drone attacks off the coast of Ukraine's neighbours
+2026-12-16,europe,geopolitics,stressed,0.1558,elmundo.es,Al menos siete muertos en un ataque ruso con misiles balísticos contra Kiev
+2026-12-16,europe,growth_labor,calm,-0.1036,cronicadecantabria.com,"Región de Murcia, Andalucía y Extremadura lideran el crecimiento del PIB en 2025, según el INE"
+2026-12-16,europe,growth_labor,calm,-0.0620,lanzadigital.com,"C-LM aumentó su PIB en 2,5% en 2025, ligeramente por debajo de la media nacional ubicada en el 2,6%"
+2026-12-16,europe,growth_labor,calm,-0.0610,swr.de,Arbeitsmarkt Rheinland-Pfalz: Mehr Arbeitslose -Tendenz steigend
+2026-12-16,europe,growth_labor,stressed,0.0914,ilfattoquotidiano.it,"L'Italia in recessione tra bonus, povertà e politica che non ascolta"
+2026-12-16,europe,growth_labor,stressed,0.0898,nwzonline.de,Argentinien rutscht in eine Rezession
+2026-12-16,europe,growth_labor,stressed,0.0638,zazoom.it,"Crosetto | Alcuni degli aiuti italiani a Kiev bloccati anche da due anni Obiettivo portare spesa per la difesa al 3,5% del Pil"
+2026-12-16,europe,inflation,calm,-0.0498,kilburntimes.co.uk,Inflation unexpectedly holds at 3.6% after petrol prices ease
+2026-12-16,europe,inflation,calm,-0.0316,newsshopper.co.uk,What factors helped to hold inflation steady in November?
+2026-12-16,europe,inflation,calm,-0.0274,personneltoday.com,"Pay awards edge up to 3.3%, as inflation holds"
+2026-12-16,europe,inflation,stressed,0.0283,que.es,IPC hoy: último dato de la inflación en España
+2026-12-16,europe,inflation,stressed,0.0267,udinetoday.it,Gli udinesi scendono ancora in piazza: nuova manifestazione contro il carovita
+2026-12-16,europe,inflation,stressed,0.0254,ledauphine.com,"Économie. Inflation, réglementations… comment la taxe d'enlèvement des ordures ménagères a bondi de 26% en cinq ans"
+2026-12-16,europe,monetary_policy,calm,-0.0309,focus.de,EZB kämpft gegen die Inflation und bremst damit Deutschlands Wirtschaft aus
+2026-12-16,europe,monetary_policy,calm,-0.0170,deraktionaer.de,EZB-Zinsentscheid: Showdown am Donnerstag
+2026-12-16,europe,monetary_policy,calm,-0.0157,finanznachrichten.de,"Britisches Pfund bleibt hinter dem Euro zurück, da schwache britische Wirtschaftsdaten die Unsicherheit über die BoE-Politik schüren"
+2026-12-16,europe,monetary_policy,stressed,0.0888,aol.co.uk,Stocks hit by growth worry ahead of Bank of England rate call
+2026-12-16,europe,monetary_policy,stressed,0.0421,vosgesmatin.fr,"Décryptage. Immobilier : hausse des taux, baisse du pouvoir d'achat, disparités régionales… pourquoi le marché se porte mal"
+2026-12-16,europe,monetary_policy,stressed,0.0293,finanznachrichten.de,"Gold scheint anfällig, da Wetten auf eine Zinserhöhung der Fed und Iran-Risiken den USD nahe einem 21-Monats-Hoch halten"
+2026-12-16,europe,trade_tariffs,calm,-0.1564,finanzen.net,EU und Indien unterzeichnen Handelsabkommen
+2026-12-16,europe,trade_tariffs,calm,-0.0855,independent.co.uk,Modi secures $500bn India-US trade deal and election endorsement from Trump in Miami
+2026-12-16,europe,trade_tariffs,calm,-0.0837,borsaitaliana.it,"Ue-India: firmato l'accordo di libero scambio, scommessa contro le guerre dei dazi -2-"
+2026-12-16,europe,trade_tariffs,stressed,0.0397,finanznachrichten.de,GPK-S rügt Kontrollverlust des Bundesrats im US-Zollstreit
+2026-12-16,europe,trade_tariffs,stressed,-0.0012,euobserver.com,The 'mother of all deals' has a catch: Why the EU-India trade deal won't be a quick fix – EUobserver
+2026-12-16,europe,trade_tariffs,stressed,-0.0162,londonmercury.com,"""What exactly is the truth?"": Pawan Khera questions USD 500 billion purchase claim in India-US trade deal"
+2026-12-16,us,energy,calm,-0.0600,clickorlando.com,Retail sales flatten in November from October but lower gas prices masked strong spending elsewhere
+2026-12-16,us,energy,calm,-0.0595,fleetowner.com,Weekly diesel and gas prices drop as EIA projects lower oil costs in 2027
+2026-12-16,us,energy,calm,-0.0503,oilprice.com,Rebounding Gulf Exports Keep Oil Prices Near 4-Month Low
+2026-12-16,us,energy,stressed,0.0686,ibtimes.com,Exxon Saw Profits Soar During the Iran War. It's Warning That a Proposed Oil Windfall Tax Could Send Gas Prices Higher.
+2026-12-16,us,energy,stressed,0.0481,zerohedge.com,"WTI Holds Gains After Surprise Crude Draw, Biggest SPR Drain Since August As 'Cave Bottoms' Loom"
+2026-12-16,us,energy,stressed,0.0418,aol.com,"Japan's imports soar as energy costs rise, resulting in a bigger trade deficit"
+2026-12-16,us,equity_markets,calm,-0.0759,idahostatejournal.com,Wall Street rallies to its best day in weeks as AI chip stocks lead the way
+2026-12-16,us,equity_markets,calm,-0.0650,rttnews.com,Continued Consolidation Predicted For China Stock Market
+2026-12-16,us,equity_markets,calm,-0.0589,latimes.com,Trade NYSE and Nasdaq Stocks on Blockchain: NantX Gets FINRA OK
+2026-12-16,us,equity_markets,stressed,0.1386,brobible.com,The Reviews For 'Avengers: Doomsday' Are So Bad That It's Actually Worrying Wall Street Analysts About Marvel's Future
+2026-12-16,us,equity_markets,stressed,0.1334,deadline.com,"'Avengers: Doomsday' A ""Misfire"" That Could Dent Marvel And Disney, Wall Street Analyst Warns"
+2026-12-16,us,equity_markets,stressed,0.1232,reflector.com,Wall Street wobbles in mixed trading a day after the Dow lost all of its gain for 2026
+2026-12-16,us,geopolitics,calm,-0.1492,humanevents.com,POSOBIEC: The Russia-Ukraine prisoner swap is a tangible victory for the Trump admin
+2026-12-16,us,geopolitics,calm,-0.1140,cbsnews.com,Kushner and Witkoff meet with Russian and Ukrainian officials on second day of mass prisoner swap
+2026-12-16,us,geopolitics,calm,-0.0954,nbcnews.com,'I started wailing': Ukrainian mother reunites with son after historic POW swap
+2026-12-16,us,geopolitics,stressed,0.1704,iheart.com,Watch: The Killers Guitarist Dave Keuning Reveals Terrifying Home Invasion
+2026-12-16,us,geopolitics,stressed,0.1354,wsbradio.com,North Korean launches a ballistic missile toward the sea
+2026-12-16,us,geopolitics,stressed,0.1209,maritime-executive.com,Russian Drones Destroy Historic Cossack Boats at Ukrainian Ship Museum
+2026-12-16,us,growth_labor,calm,-0.1067,thedickinsonpress.com,ReadyND aims to prep North Dakota sites for economic growth
+2026-12-16,us,growth_labor,calm,-0.0692,newsday.com,Riverhead Town payroll data from 2014-2025
+2026-12-16,us,growth_labor,calm,-0.0658,newsday.com,East Hampton Town payroll data from 2014-2025
+2026-12-16,us,growth_labor,stressed,0.0906,ctnewsjunkie.com,CT Unemployment System Could Be Down A Week After AI Cyber Attack
+2026-12-16,us,growth_labor,stressed,0.0881,bangordailynews.com,Maine takes unemployment system offline after suspected cyberattack
+2026-12-16,us,growth_labor,stressed,0.0617,citizensvoice.com,Governors of Missouri and Virginia announce actions over cyberattacks on unemployment systems
+2026-12-16,us,inflation,calm,-0.0236,cbsnews.com,"Will inflation ever ease, and other key economic questions for 2027"
+2026-12-16,us,inflation,calm,0.0345,cbs58.com,"Marquette Law School poll: Trump approval falls to 32%, lowest of second term, as inflation tops concerns"
+2026-12-16,us,inflation,calm,0.0349,investmentnews.com,Financial stress hits Americans hard as cost of living tops 2027 resolution list
+2026-12-16,us,inflation,stressed,0.0368,bignewsnetwork.com,South Africa's inflation hits highest level in nearly two years
+2026-12-16,us,inflation,stressed,0.0349,investmentnews.com,Financial stress hits Americans hard as cost of living tops 2027 resolution list
+2026-12-16,us,inflation,stressed,0.0345,cbs58.com,"Marquette Law School poll: Trump approval falls to 32%, lowest of second term, as inflation tops concerns"
+2026-12-16,us,monetary_policy,calm,-0.0709,ktiv.com,Nebraska disability service providers sue over Medicaid rate cuts
+2026-12-16,us,monetary_policy,calm,-0.0498,nwaonline.com,OTHERS SAY: The Fed does its job | Northwest Arkansas Democrat-Gazette
+2026-12-16,us,monetary_policy,calm,-0.0352,wkyt.com,Powell County families voice frustration over district's response to teacher's arrest
+2026-12-16,us,monetary_policy,stressed,0.0721,aol.com,"AI boom could trigger financial crisis, warns Fed rate-setter"
+2026-12-16,us,monetary_policy,stressed,0.0579,fool.com,The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market?
+2026-12-16,us,monetary_policy,stressed,0.0530,econotimes.com,Rate Expectations Pressure U.S. Markets as Fed's 2027 Projection Rises
+2026-12-16,us,trade_tariffs,calm,-0.1404,euronews.com,Live - EU summit: Leaders to meet Modi after free trade deal signature
+2026-12-16,us,trade_tariffs,calm,-0.0876,austinglobe.com,"India-US interim trade deal marks major milestone, sensitive sectors protected: Foreign affairs expert Robinder Sachdev"
+2026-12-16,us,trade_tariffs,calm,-0.0712,wsls.com,Mexico will continue pushing for trade deal with US after boosting ties with Brazil and Canada
+2026-12-16,us,trade_tariffs,stressed,0.0915,mymotherlode.com,Carney rules out a bad trade deal with Trump and warns of an AI crisis at G20 summit
+2026-12-16,us,trade_tariffs,stressed,0.0562,wn.com,Indian farmers protest Modi-Trump trade deal over fears of US agricultural imports
+2026-12-16,us,trade_tariffs,stressed,0.0428,the-messenger.com,"Trump seeks tariffs on Brazil's jets, which could increase US airfares without boosting US aircraft sales | National"
