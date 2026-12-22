@@ -6347,3 +6347,235 @@ date,region,topic,kind,tone,source,title
 2026-12-18,us,trade_tariffs,stressed,0.0533,miamitimesonline.com,"Ron DeSantis expects Democratic votes in January to stop tariffs, Iran war funding"
 2026-12-18,us,trade_tariffs,stressed,0.0218,citizensvoice.com,Trump's 50% tariffs on Canadian vehicles could be delayed
 2026-12-18,us,trade_tariffs,stressed,0.0159,abcnews.com,"Trump could delay 50% tariffs on Canadian vehicles, US ambassador says"
+2026-12-19,europe,energy,calm,0.0085,t-online.de,Batteriespeicher boomen: Branche erwartet sinkende Strompreise
+2026-12-19,europe,energy,calm,0.0111,parisguardian.com,"Falling energy prices, reversal in global rate hikes could limit further RBI rate hikes: ICICI Bank"
+2026-12-19,europe,energy,stressed,0.0111,parisguardian.com,"Falling energy prices, reversal in global rate hikes could limit further RBI rate hikes: ICICI Bank"
+2026-12-19,europe,energy,stressed,0.0085,t-online.de,Batteriespeicher boomen: Branche erwartet sinkende Strompreise
+2026-12-19,europe,equity_markets,calm,-0.1211,boerse-online.de,KI heizt die Börse an: Diese Aktie profitiert vom Engpass – und ist günstig bewertet
+2026-12-19,europe,equity_markets,calm,-0.0729,stock-world.de,Fannie Mae Aktie: Am Freitag mit Wall Street hoch!
+2026-12-19,europe,equity_markets,calm,-0.0363,boerse-online.de,Union Pacific Corporation Aktie - BÖRSE ONLINE
+2026-12-19,europe,equity_markets,stressed,0.0350,boursorama.com,"Forum Bourse 2CRSI - 18/12/2026 16:32:14 - Les rats quittent le navire, une n ème fois"
+2026-12-19,europe,equity_markets,stressed,0.0032,lefigaro.fr,Bourse : les stratégies des gérants pour investir dans un marché où tout se dérobe
+2026-12-19,europe,equity_markets,stressed,0.0005,boursorama.com,Forum Bourse 2CRSI - 19/12/2026 10:24:09 - 2CRSi : Extrapolation des chiffres actuels en vue du 7 janvier.
+2026-12-19,europe,geopolitics,calm,-0.0732,zazoom.it,Un tempo distanti ora vicini | a Modena l' incontro e la cena fra Renzi e D' Alema tra primarie Ucraina e Campo largo
+2026-12-19,europe,geopolitics,calm,-0.0677,europapress.tv,El Gobierno entrega los restos de dos víctimas de la Guerra Civil exhumadas en Cuelgamuros
+2026-12-19,europe,geopolitics,calm,-0.0636,elmundo.es,Guerra entre Buckingham y Downing Street por la abolición de la Cámara de los Lores
+2026-12-19,europe,geopolitics,stressed,0.1551,elpais.com,Estonia faces a growing Russian threat on two fronts: Military escalation and a hybrid strategy of sabotage and espionage
+2026-12-19,europe,geopolitics,stressed,0.1540,ilmessaggero.it,"Russia, la guerra nel Mar Nero: droni su tre mercantili, F-16 di Bucarest ne abbatte uno. Trai attacchi e aerei spia Nato, rischio escalation"
+2026-12-19,europe,geopolitics,stressed,0.1502,ilgazzettino.it,"Guerra Ucraina, attacco russo su Zaporizhzhia, un morto e tre feriti"
+2026-12-19,europe,growth_labor,calm,-0.0033,zazoom.it,"Istruzione la Svezia spende il 7,2% del PIL l'Italia il 4% | terzultima in Europa come nel 2023 Peggio solo Grecia e Irlanda"
+2026-12-19,europe,growth_labor,calm,0.0244,lalsace.fr,Mulhouse. 48 000 € d'allocations-chômage indûment perçues : huit mois ferme pour le travailleur frontalier
+2026-12-19,europe,growth_labor,calm,0.0522,onvista.de,Wochenrückblick – Zinsentscheide und schwache Konjunkturprognosen
+2026-12-19,europe,growth_labor,stressed,0.0882,surinenglish.com,"Bank of Spain revises its inflation forecast upwards, while deficit, public debt and unemployment forecasts worsen"
+2026-12-19,europe,growth_labor,stressed,0.0627,marca.com,El Guggenheim anuncia 36 despidos apenas una semana después de inaugurar su museo más grande del mundo
+2026-12-19,europe,growth_labor,stressed,0.0522,onvista.de,Wochenrückblick – Zinsentscheide und schwache Konjunkturprognosen
+2026-12-19,europe,inflation,calm,-0.0241,franceinfo.fr,"Un tiers des salariés (37%) ont un salaire net inférieur à celui qu'ils avaient en 2021, quand on prend on compte l'inflation"
+2026-12-19,europe,inflation,calm,0.0077,surinenglish.com,"Bank of Spain revises its inflation forecast upwards, while deficit, public debt and unemployment forecasts worsen"
+2026-12-19,europe,inflation,calm,0.0188,lefigaro.fr,Jérôme Fourquet : «Comment l'inflation a changé nos vies (et nous appauvrit)»
+2026-12-19,europe,inflation,stressed,0.0496,lbc.co.uk,Almost 400 arrested as cost-of-living riots sweep France
+2026-12-19,europe,inflation,stressed,0.0223,dailyrecord.co.uk,"France deploys 70,000 police and restricts cost of living protests"
+2026-12-19,europe,inflation,stressed,0.0188,lefigaro.fr,Jérôme Fourquet : «Comment l'inflation a changé nos vies (et nous appauvrit)»
+2026-12-19,europe,monetary_policy,calm,-0.0656,xornalgalicia.com,"Reducción de 27 a 21 organismos de la Administración Central del Estado, conformados por 20 ministerios y el Banco Central de Cuba. - Noticias de Galicia y actualidad"
+2026-12-19,europe,monetary_policy,calm,-0.0336,zazoom.it,"Rialzo dei tassi stangata da 1,2 miliardi per famiglie e imprese"
+2026-12-19,europe,monetary_policy,calm,-0.0116,onvista.de,Wochenrückblick – Zinsentscheide und schwache Konjunkturprognosen
+2026-12-19,europe,monetary_policy,stressed,0.0484,parisguardian.com,"Falling energy prices, reversal in global rate hikes could limit further RBI rate hikes: ICICI Bank"
+2026-12-19,europe,monetary_policy,stressed,0.0358,zazoom.it,Mutui con il rialzo dei tassi ci sono 32mila euro in meno per comprare casa La guida al mercato
+2026-12-19,europe,monetary_policy,stressed,-0.0054,stuttgarter-nachrichten.de,"„EZB-Zinserhöhung schon eingepreist"" – für Häuslebauer aktuell sogar billiger"
+2026-12-19,europe,trade_tariffs,calm,0.0759,leaderlive.co.uk,Trump threatens to pull troops from South Korea unless trade deal agreed
+2026-12-19,europe,trade_tariffs,stressed,0.0759,leaderlive.co.uk,Trump threatens to pull troops from South Korea unless trade deal agreed
+2026-12-19,us,energy,calm,-0.0615,newtoncountytimes.com,"Gas prices are falling, but your budget isn't off the hook yet"
+2026-12-19,us,energy,calm,0.0111,ohiostandard.com,"Falling energy prices, reversal in global rate hikes could limit further RBI rate hikes: ICICI Bank"
+2026-12-19,us,energy,calm,0.0180,wdam.com,Church offering $1 off gas prices at 5 Hub City locations Saturday
+2026-12-19,us,energy,stressed,0.0355,ktvu.com,"Speedway, Kwik Trip hit with gas price-fixing lawsuit: 4 things you need to know"
+2026-12-19,us,energy,stressed,0.0254,lockportjournal.com,State comptroller report says energy bills rose 50% between 2020 and 2025
+2026-12-19,us,energy,stressed,0.0180,wdam.com,Church offering $1 off gas prices at 5 Hub City locations Saturday
+2026-12-19,us,equity_markets,calm,-0.0895,ktbb.com,"US stocks rally to the finish of their best 3-day stretch since two Aprils ago – KTBB News, Weather, Talk"
+2026-12-19,us,equity_markets,calm,-0.0850,ohiostandard.com,"U.S. stocks end week on high, Nasdaq jumps 468 points"
+2026-12-19,us,equity_markets,calm,-0.0825,newsminer.com,US stocks surge for third day as confidence in AI trade returns
+2026-12-19,us,equity_markets,stressed,0.1051,wsbradio.com,"Confronting scandal, Nvidia's fate is tied up with that of Wall Street"
+2026-12-19,us,equity_markets,stressed,0.0749,fool.com,"Here's How Much Anthropic Stock Will Be Worth by Year-End 2027, According to Wall Street Analysts"
+2026-12-19,us,equity_markets,stressed,0.0478,fool.com,The Stock Market Is Doing Something Only Witnessed 2 Times in 155 Years. History Suggests This Could Come Next.
+2026-12-19,us,geopolitics,calm,-0.0894,austinglobe.com,"Zelenskyy outlines three-phase ceasefire discussed with Trump, highlights EU and NATO defence talks"
+2026-12-19,us,geopolitics,calm,-0.0222,foxla.com,"Pentagon goes mobile with new myPay app for troops, retirees and civilians"
+2026-12-19,us,geopolitics,calm,0.0004,taylorvilledailynews.com,"Exclusive-US Senate will probe how Trump took US to war in Iran, senior lawmaker says"
+2026-12-19,us,geopolitics,stressed,0.1150,wlrn.org,"As US rhetoric against Cuba rises, could an invasion be coming?"
+2026-12-19,us,geopolitics,stressed,0.1118,reflector.com,Romanian president blames Russia for drone attacks against 3 ships in Black Sea
+2026-12-19,us,geopolitics,stressed,0.1082,reflector.com,Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents
+2026-12-19,us,growth_labor,calm,-0.0507,nacion.com,"Migrantes generan el 6,5% del PIB de Costa Rica, pero casi la mitad trabaja desde la informalidad, revela estudio"
+2026-12-19,us,growth_labor,calm,0.0111,inlandnewstoday.com,INT: EDD: More jobless are finding work
+2026-12-19,us,growth_labor,calm,0.0420,iheart.com,Florida's Jobless Rate Drops In November | WMMB-AM
+2026-12-19,us,growth_labor,stressed,0.0420,iheart.com,Florida's Jobless Rate Drops In November | WMMB-AM
+2026-12-19,us,growth_labor,stressed,0.0111,inlandnewstoday.com,INT: EDD: More jobless are finding work
+2026-12-19,us,growth_labor,stressed,-0.0507,nacion.com,"Migrantes generan el 6,5% del PIB de Costa Rica, pero casi la mitad trabaja desde la informalidad, revela estudio"
+2026-12-19,us,inflation,calm,-0.0174,mvariety.com,"US consumer sentiment improves in December, but inflation concerns remain"
+2026-12-19,us,inflation,calm,0.0033,jacksonvilleprogress.com,Inflation and how consumers feel about the economy remain the big focus this week
+2026-12-19,us,inflation,calm,0.0105,bignewsnetwork.com,ECB raises rates again as Iran war keeps inflation high
+2026-12-19,us,inflation,stressed,0.0553,nypost.com,French police clash with cost of living protesters
+2026-12-19,us,inflation,stressed,0.0265,wlky.com,"Small crowds in France defy bans on cost of living protests as 70,000 police are deployed"
+2026-12-19,us,inflation,stressed,0.0208,abcnews.com,"France deploys 70,000 police, imposes restrictions ahead of cost of living protests"
+2026-12-19,us,monetary_policy,calm,-0.0430,lufkindailynews.com,"Trump says he wants Fed's Cook out, as Hassett prepares report"
+2026-12-19,us,monetary_policy,calm,-0.0349,wkyt.com,Petition seeks removal of Powell County superintendent after teacher's arrest
+2026-12-19,us,monetary_policy,calm,-0.0319,kdminer.com,ACC's approval of utility rate hike makes unlikely political allies
+2026-12-19,us,monetary_policy,stressed,0.0484,ohiostandard.com,"Falling energy prices, reversal in global rate hikes could limit further RBI rate hikes: ICICI Bank"
+2026-12-19,us,monetary_policy,stressed,0.0199,bignewsnetwork.com,ECB raises rates again as Iran war keeps inflation high
+2026-12-19,us,monetary_policy,stressed,0.0150,heraldglobe.com,"ECB lifts deposit rate to 2.75%, says outlook uncertain"
+2026-12-19,us,trade_tariffs,calm,-0.0937,superiortelegram.com,US agrees to extend Trump tariff refunds for smaller importers
+2026-12-19,us,trade_tariffs,calm,0.0073,westhawaiitoday.com,"Democrats' first 100-hour to-do list: Medicaid, Iran and tariffs"
+2026-12-19,us,trade_tariffs,calm,0.0373,bignewsnetwork.com,U.S. gov't agrees to refund tariffs to smaller importers
+2026-12-19,us,trade_tariffs,stressed,0.0509,kpic.com,"Jeffries sets Democrats' first 100 hours: Medicaid, tariffs, and Iran war in focus"
+2026-12-19,us,trade_tariffs,stressed,0.0373,bignewsnetwork.com,U.S. gov't agrees to refund tariffs to smaller importers
+2026-12-19,us,trade_tariffs,stressed,0.0073,westhawaiitoday.com,"Democrats' first 100-hour to-do list: Medicaid, Iran and tariffs"
+2026-12-20,europe,energy,calm,0.0122,finanzen.net,"Aktueller Marktbericht zum Goldpreis, Ölpreis & Co."
+2026-12-20,europe,energy,calm,0.0372,ilgiorno.it,"Caro energia, l'allarme delle Pmi tra Lecco e Sondrio: ""Senza interventi non reggiamo"""
+2026-12-20,europe,energy,calm,0.0388,messengernewspapers.co.uk,Cheapest petrol and diesel prices in Trafford revealed
+2026-12-20,europe,energy,stressed,0.0388,messengernewspapers.co.uk,Cheapest petrol and diesel prices in Trafford revealed
+2026-12-20,europe,energy,stressed,0.0372,ilgiorno.it,"Caro energia, l'allarme delle Pmi tra Lecco e Sondrio: ""Senza interventi non reggiamo"""
+2026-12-20,europe,energy,stressed,0.0122,finanzen.net,"Aktueller Marktbericht zum Goldpreis, Ölpreis & Co."
+2026-12-20,europe,equity_markets,calm,0.0238,finanzas.com,La trampa de los beneficios récord que trae de cabeza a Wall Street
+2026-12-20,europe,equity_markets,calm,0.0414,dailyforex.com,"Nasdaq 100 Rebounds as Gold, Bitcoin and Currencies Struggle"
+2026-12-20,europe,equity_markets,stressed,0.0414,dailyforex.com,"Nasdaq 100 Rebounds as Gold, Bitcoin and Currencies Struggle"
+2026-12-20,europe,equity_markets,stressed,0.0238,finanzas.com,La trampa de los beneficios récord que trae de cabeza a Wall Street
+2026-12-20,europe,geopolitics,calm,-0.0843,bridportnews.co.uk,Pope voices hope Russian ceasefires in Ukraine may bring lasting peace
+2026-12-20,europe,geopolitics,calm,-0.0803,savonanews.it,"La Russa ""Il Natale porti consiglio, auspichiamo che la pace sia vicina"" - Savonanews.it"
+2026-12-20,europe,geopolitics,calm,-0.0797,ilfattoquotidiano.it,Papa Leone XIV: tregua natalizia Russia-Ucraina apra a pace definitiva
+2026-12-20,europe,geopolitics,stressed,0.1547,ilgazzettino.it,"Russia, la guerra nel Mar Nero: droni su tre mercantili, F-16 di Bucarest ne abbatte uno. Tra attacchi e aerei spia Nato, rischio escalation"
+2026-12-20,europe,geopolitics,stressed,0.1440,harzkurier.de,Explosionen in Serbien: Ursache offen – US‑Geheimdienste verdächtigen Russland
+2026-12-20,europe,geopolitics,stressed,0.1433,merkur.de,Ukraine News: Schwere Angriffe auf Saporischschja & Gegenschlag
+2026-12-20,europe,growth_labor,calm,-0.0781,italpress.com,"Malta, nel 2026 il Pil dovrebbe crescere del 4,3%"
+2026-12-20,europe,growth_labor,calm,-0.0624,murcia.com,La Comunidad destina un millón de euros para ofrecer orientación personalizada a personas en desempleo de difícil inserción laboral
+2026-12-20,europe,growth_labor,calm,-0.0236,italpress.com,Cina: PIL e PIL pro capite verso nuovi massimi nel 2026
+2026-12-20,europe,growth_labor,stressed,-0.0236,italpress.com,Cina: PIL e PIL pro capite verso nuovi massimi nel 2026
+2026-12-20,europe,growth_labor,stressed,-0.0624,murcia.com,La Comunidad destina un millón de euros para ofrecer orientación personalizada a personas en desempleo de difícil inserción laboral
+2026-12-20,europe,growth_labor,stressed,-0.0781,italpress.com,"Malta, nel 2026 il Pil dovrebbe crescere del 4,3%"
+2026-12-20,europe,inflation,calm,0.0017,nottinghampost.com,Nottingham's Winter Wonderland traders reflect on 'quiet' year amid cost-of-living pressures
+2026-12-20,europe,inflation,calm,0.0185,jeuneafrique.com,CPI : le fils de Jomo Kenyatta dans le viseur de Luis Moreno-Ocampo
+2026-12-20,europe,inflation,calm,0.0290,theuknews.com,"Winter Session to begin tomorrow amid Opposition push for debate on SIR, tribal rights, inflation and coal mine tragedy"
+2026-12-20,europe,inflation,stressed,0.0290,theuknews.com,"Winter Session to begin tomorrow amid Opposition push for debate on SIR, tribal rights, inflation and coal mine tragedy"
+2026-12-20,europe,inflation,stressed,0.0185,jeuneafrique.com,CPI : le fils de Jomo Kenyatta dans le viseur de Luis Moreno-Ocampo
+2026-12-20,europe,inflation,stressed,0.0017,nottinghampost.com,Nottingham's Winter Wonderland traders reflect on 'quiet' year amid cost-of-living pressures
+2026-12-20,europe,monetary_policy,calm,-0.0104,ilmattino.it,"Bce, il nuovo rialzo dei tassi di interesse costerà 1,2 miliardi a famiglie e imprese"
+2026-12-20,europe,monetary_policy,stressed,-0.0104,ilmattino.it,"Bce, il nuovo rialzo dei tassi di interesse costerà 1,2 miliardi a famiglie e imprese"
+2026-12-20,europe,trade_tariffs,calm,0.0956,ilgiornale.it,"Dopo i dazi, Washington muove guerra alle Dop: così l'America vuole appropriarsi dei nomi dei formaggi italiani – il Giornale"
+2026-12-20,europe,trade_tariffs,stressed,0.0956,ilgiornale.it,"Dopo i dazi, Washington muove guerra alle Dop: così l'America vuole appropriarsi dei nomi dei formaggi italiani – il Giornale"
+2026-12-20,us,energy,calm,-0.0670,foxbusiness.com,"Gas prices fall to $3.34, lowest since March as Christmas travel begins"
+2026-12-20,us,energy,calm,-0.0464,wbtv.com,Gas prices falling ahead of holiday travel
+2026-12-20,us,energy,calm,-0.0344,trib.com,Wyoming gas prices fall 13 cents before holidays
+2026-12-20,us,energy,stressed,-0.0179,fool.com,Gas Prices Have Fallen 20% Since October. History Says Here's What That Could Mean for Stocks in 2027.
+2026-12-20,us,energy,stressed,-0.0189,abc17news.com,Near-record holiday travel expected as gas prices fall across Mid-Missouri
+2026-12-20,us,energy,stressed,-0.0344,trib.com,Wyoming gas prices fall 13 cents before holidays
+2026-12-20,us,equity_markets,calm,-0.0091,aol.com,JPMorgan Sees $19 Billion of Index Buying as Anthropic Stock Joins the Nasdaq-100 Monday
+2026-12-20,us,equity_markets,calm,-0.0028,zerohedge.com,Sunday Fun: Wall Street's Rule of Nine — Folklore or Formula?
+2026-12-20,us,equity_markets,calm,0.0013,cnbc.com,"Running shoe sales rise as On, Deckers stocks fall"
+2026-12-20,us,equity_markets,stressed,0.0974,fool.com,Stop Expecting an Average Year From the S&P 500
+2026-12-20,us,equity_markets,stressed,0.0398,aol.com,Prediction: This 1 Vanguard ETF Will Outperform the S&P 500 for the Next Decade
+2026-12-20,us,equity_markets,stressed,0.0155,fool.com,Will Higher Interest Rates Trigger a Bear Market in 2027? Here's What History Says.
+2026-12-20,us,geopolitics,calm,-0.0889,wamc.org,Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine
+2026-12-20,us,geopolitics,calm,-0.0561,antiwar.com,Eisenkot Says Israeli Troops To Remain in Gaza 'For a Very Long Time'
+2026-12-20,us,geopolitics,calm,-0.0239,channelnewsasia.com,Israel PM vows no 'surrender' after violent anti-government protests
+2026-12-20,us,geopolitics,stressed,0.1366,bignewsnetwork.com,"Urgent: Crimean Bridge traffic suspended after attack by over 200 drones, missiles"
+2026-12-20,us,geopolitics,stressed,0.1317,antiwar.com,Saudi Airstrikes on Yemen's Sanaa and Hodeidah Kill at Least 16 Civilians Over Two Days
+2026-12-20,us,geopolitics,stressed,0.1307,channelnewsasia.com,"Israeli drone strikes kill three in Gaza: civil defence, hospital"
+2026-12-20,us,growth_labor,calm,-0.0475,bignewsnetwork.com,China's GDP scale estimated to reach new height in 2026: official
+2026-12-20,us,growth_labor,calm,-0.0092,hayspost.com,KDOL offers new way to file unemployment claims
+2026-12-20,us,growth_labor,calm,0.0432,bozemandailychronicle.com,"Brutal job market hits Black women hardest, with long-term unemployment soaring"
+2026-12-20,us,growth_labor,stressed,0.0471,kctv5.com,KDOL offers alternative filing option as unemployment system remains offline
+2026-12-20,us,growth_labor,stressed,0.0432,bozemandailychronicle.com,"Brutal job market hits Black women hardest, with long-term unemployment soaring"
+2026-12-20,us,growth_labor,stressed,-0.0092,hayspost.com,KDOL offers new way to file unemployment claims
+2026-12-20,us,inflation,calm,0.0376,wmtw.com,"2026 economy in 6 charts: inflation, wages and gas"
+2026-12-20,us,inflation,stressed,0.0376,wmtw.com,"2026 economy in 6 charts: inflation, wages and gas"
+2026-12-20,us,monetary_policy,calm,-0.0081,readingeagle.com,"Los 24 puntos de Powell ayudan a Bulls a frenar a Wembanyama y Harper, 111-107"
+2026-12-20,us,monetary_policy,calm,-0.0011,aol.com,Central Banks Own Tons of Gold. Should Your Retirement Account Own Any?
+2026-12-20,us,monetary_policy,calm,0.0208,zerohedge.com,"""Rebalancing Boost"": After Three Years Of Selling, Index Funds Must Buy $3.8BN Of Gold In January... If The Fed Doesn't Get There First"
+2026-12-20,us,monetary_policy,stressed,0.0895,fool.com,Will Higher Interest Rates Trigger a Bear Market in 2027? Here's What History Says.
+2026-12-20,us,monetary_policy,stressed,0.0232,pittsburghstar.com,Japan lifts interest rates to highest level in 31 years
+2026-12-20,us,monetary_policy,stressed,0.0208,zerohedge.com,"""Rebalancing Boost"": After Three Years Of Selling, Index Funds Must Buy $3.8BN Of Gold In January... If The Fed Doesn't Get There First"
+2026-12-20,us,trade_tariffs,calm,-0.0826,yahoo.com,"Senate passes chip export control legislation, sends package to House"
+2026-12-20,us,trade_tariffs,calm,-0.0400,techcrunch.com,US Senate passes new chip export controls
+2026-12-20,us,trade_tariffs,calm,-0.0046,military-technologies.net,US issues interim rule easing export controls on some space technologies
+2026-12-20,us,trade_tariffs,stressed,0.0192,wgauradio.com,Congress acts to tighten AI export controls in aftermath of Nvidia probes
+2026-12-20,us,trade_tariffs,stressed,-0.0046,military-technologies.net,US issues interim rule easing export controls on some space technologies
+2026-12-20,us,trade_tariffs,stressed,-0.0400,techcrunch.com,US Senate passes new chip export controls
+2026-12-21,europe,energy,calm,-0.0208,inverness-courier.co.uk,"Christmas comes early for Black Isle business owners after £42,000 energy bill turnaround"
+2026-12-21,europe,energy,calm,0.0004,nwzonline.de,"Straße von Hormus aktuell: Live-Karte, Schiffe, Ölpreis am 21.12.2026"
+2026-12-21,europe,energy,calm,0.0092,actuarialpost.co.uk,Tech rebounds and falling gas prices ease inflation worries
+2026-12-21,europe,energy,stressed,0.0672,onvista.de,Ölpreise legen erneut zu - Iranische Angriffe gefährden Öllieferungen
+2026-12-21,europe,energy,stressed,0.0279,lercio.it,Caro carburanti: autista napoletano si ferma a uno stop per protesta
+2026-12-21,europe,energy,stressed,0.0217,chroniclelive.co.uk,Map shows how many North East households will get £100 towards energy bills
+2026-12-21,europe,equity_markets,calm,-0.1950,boersennews.de,Freundlicher Wochenauftakt an den Börsen
+2026-12-21,europe,equity_markets,calm,-0.1860,onvista.de,Börsen setzen zu Beginn der Weihnachtswoche Erholung fort
+2026-12-21,europe,equity_markets,calm,-0.1626,finanznachrichten.de,US-Börsen starten positiv in die Weihnachtswoche
+2026-12-21,europe,equity_markets,stressed,0.0585,tradingsat.com,"Vinci : Une facture de près d'1 milliard d'euros en cumulé… Plombés par les taxes du Budget 2027, Vinci et Eiffage sabrent leurs objectifs et reculent en Bourse"
+2026-12-21,europe,equity_markets,stressed,0.0364,ilpescara.it,"Sola (M5s) torna all'attacco sul mercato ittico: ""Celebrano la marineria sulle borse, ma la costringono ad andarsene"""
+2026-12-21,europe,equity_markets,stressed,0.0323,tagesspiegel.de,Geldpolitik verändert die Börsen-Dynamik: Die Folgen der neuen Zinswelt
+2026-12-21,europe,geopolitics,calm,-0.1218,n-tv.de,Regierungswechsel in Tel Aviv: Israel ernennt erstmals Botschafter für Marokko
+2026-12-21,europe,geopolitics,calm,-0.1080,publico.es,Navidad sin tregua para los profesores: su pulso histórico con Ayuso no termina con las vacaciones
+2026-12-21,europe,geopolitics,calm,-0.1026,tg.la7.it,"Israele, Eisenkot da Trump: Iran e Gaza al centro dell'incontro"
+2026-12-21,europe,geopolitics,stressed,0.1290,iltempo.it,"La minaccia dell'Iran: ""Prenderemo provvedimenti contro gli Emirati Arabi"""
+2026-12-21,europe,geopolitics,stressed,0.1185,focus.de,Ukraine attackiert russische Drohnenbasis in der Region Kuban
+2026-12-21,europe,geopolitics,stressed,0.1108,ilpost.it,Per l'intelligence statunitense dietro l'esplosione in Serbia c'è la Russia
+2026-12-21,europe,growth_labor,calm,-0.0347,tagesschau.de,ifo-Institut: Unternehmen planen weiteren Stellenabbau
+2026-12-21,europe,growth_labor,calm,-0.0138,finanznachrichten.de,Unternehmen planen 2027 weiteren Stellenabbau - auch Dienstleister wollen Personal einsparen
+2026-12-21,europe,growth_labor,calm,0.0283,antena3.com,El SEPE concederá a partir de 2027 el subsidio por desempleo a estos trabajadores
+2026-12-21,europe,growth_labor,stressed,0.0283,antena3.com,El SEPE concederá a partir de 2027 el subsidio por desempleo a estos trabajadores
+2026-12-21,europe,growth_labor,stressed,-0.0138,finanznachrichten.de,Unternehmen planen 2027 weiteren Stellenabbau - auch Dienstleister wollen Personal einsparen
+2026-12-21,europe,growth_labor,stressed,-0.0347,tagesschau.de,ifo-Institut: Unternehmen planen weiteren Stellenabbau
+2026-12-21,europe,inflation,calm,-0.0468,abcbourse.com,"USA: Vers une ouverture favorable à Wall Street, l'inflation PCE retiendra l'attention…"
+2026-12-21,europe,inflation,calm,-0.0340,lasexta.com,"Camarero señala las prioridades económicas del PP: ""Quiere ajustar el IRPF a la inflación y aprobar nuevos presupuestos antes de junio"""
+2026-12-21,europe,inflation,calm,-0.0160,expansion.com,Mapfre se prepara para el golpe de la inflación en el seguro de autos
+2026-12-21,europe,inflation,stressed,0.0359,marketbusinessnews.com,US consumer prices edged down as gasoline outweighed food increases
+2026-12-21,europe,inflation,stressed,0.0209,abc.es,Las Letras del Tesoro cierran el año con las mayores rentabilidades desde 2024 aupadas por la inflación
+2026-12-21,europe,inflation,stressed,-0.0003,actuarialpost.co.uk,Tech rebounds and falling gas prices ease inflation worries
+2026-12-21,europe,monetary_policy,calm,-0.0123,expansion.com,El BCE lanzará directrices para que la banca se defienda de riesgos ligados a la IA
+2026-12-21,europe,monetary_policy,calm,-0.0103,finanznachrichten.de,"Goldpreis fällt unter 3.650 USD, da Wetten auf eine Zinserhöhung der Fed und die Risiken im Zusammenhang mit dem Iran den USD im Vorfeld der US-PCE-Daten stützen"
+2026-12-21,europe,monetary_policy,calm,-0.0035,lavanguardia.com,El BCE recomienda tener efectivo en casa ante la oleada de ciberataques
+2026-12-21,europe,monetary_policy,stressed,0.0405,tagesspiegel.de,Immer mehr und ausgefeiltere Cyberangriffe: EZB-Bankenaufseherin rät zu Bargeld für Notfälle
+2026-12-21,europe,monetary_policy,stressed,0.0402,come-on.de,Fed plant Zinserhöhung 2027: US-Anleihemarkt warnt vor Fehler
+2026-12-21,europe,monetary_policy,stressed,0.0266,traderlink.it,"**Titolo SEO:** Mercati finanziari: dollaro, Wall Street e BCE"
+2026-12-21,europe,trade_tariffs,calm,-0.0969,aol.co.uk,EU and UK agree to suspend tariffs on each other's EV exports
+2026-12-21,europe,trade_tariffs,calm,-0.0638,borsaitaliana.it,"Auto: Ue e Uk, accordo per rinvio di 2 anni dazi su veicoli elettrici"
+2026-12-21,europe,trade_tariffs,calm,-0.0181,news.de,Automobilindustrie: EU und Großbritannien wenden Zölle auf E-Autos vorerst ab
+2026-12-21,europe,trade_tariffs,stressed,0.0008,rheinpfalz.de,"Handelskonflikt mit Türkei: Streit um „Made in Europe"" - Wirtschaft"
+2026-12-21,europe,trade_tariffs,stressed,-0.0061,cronicadecantabria.com,"La UE rebajará aranceles a productos venezolanos como café, cacao, productos químicos o cemento"
+2026-12-21,europe,trade_tariffs,stressed,-0.0123,rnz.de,Brexit-Folge: EU und Großbritannien wenden Zölle auf E-Autos vorerst ab - Wirtschaft Regional
+2026-12-21,us,energy,calm,-0.0812,iheart.com,"Gas Prices are Down Just in Time for the Holidays, but For How Long?"
+2026-12-21,us,energy,calm,-0.0779,wset.com,Virginia gas prices drop ahead of busy holiday travel week
+2026-12-21,us,energy,calm,-0.0335,abc6onyourside.com,"Columbus gas prices slide 23.9 cents in a week, averaging $2.63 Monday"
+2026-12-21,us,energy,stressed,0.0756,mvariety.com,Oil prices up as Middle East attacks stoke supply uncertainty
+2026-12-21,us,energy,stressed,0.0437,iheart.com,What's Next For Oil Prices? | Talk Radio 1190
+2026-12-21,us,energy,stressed,0.0383,ksbw.com,"$3.00 is most common gas price nationwide, as holiday travelers hit the road"
+2026-12-21,us,equity_markets,calm,-0.1275,noticiassin.com,Wall Street abre al alza y prolonga su recuperación impulsada por tecnológicas
+2026-12-21,us,equity_markets,calm,-0.1053,hawaiitelegraph.com,U.S. stock markets kick off new week with moderate gains
+2026-12-21,us,equity_markets,calm,-0.1036,idahopress.com,Asian shares advance after US stocks rally to their best 3-day stretch since two Aprils ago
+2026-12-21,us,equity_markets,stressed,0.0780,aol.com,"How SCHD Held Up in the 2020 Crash and the 2022 Bear Market, and What That Means for 2027"
+2026-12-21,us,equity_markets,stressed,0.0726,seekingalpha.com,Naughty or Nice? The S&P 500's biggest winners and losers of 2026
+2026-12-21,us,equity_markets,stressed,0.0716,aol.com,"If Another Stock Market Crash Arrives, History Says What the First Year After the Bottom Looks Like"
+2026-12-21,us,geopolitics,calm,-0.1136,bignewsnetwork.com,Russia hopes to resume trilateral talks on Ukraine after New Year holidays: Kremlin
+2026-12-21,us,geopolitics,calm,-0.0754,butlereagle.com,Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine
+2026-12-21,us,geopolitics,calm,-0.0470,channelnewsasia.com,Saddam Haftar to take over from his father as Libya's eastern military chief
+2026-12-21,us,geopolitics,stressed,0.2065,rawstory.com,America's doomsday missile hit by embarrassing blunder that rocks nuke program
+2026-12-21,us,geopolitics,stressed,0.1936,kesq.com,Romania faces 'full spectrum' of Russian hybrid warfare as drone attacks intensify
+2026-12-21,us,geopolitics,stressed,0.1387,kurv.com,Russia Kills 4 In Ukraine As Kyiv Attacks Crimea's Kerch Bridge With 200 Drones And Missiles – 710am KURV
+2026-12-21,us,growth_labor,calm,0.0545,noticiassin.com,Clientelismo frena las reformas para duplicar el PIB
+2026-12-21,us,growth_labor,calm,0.0979,kansaspublicradio.org,Kansas cyberattack leaves some people waiting even longer for unemployment payments
+2026-12-21,us,growth_labor,calm,0.1294,townhall.com,The Brutal Reason Why Portland's Chief Economist Refuses to Say the City Is in a Recession
+2026-12-21,us,growth_labor,stressed,0.1294,townhall.com,The Brutal Reason Why Portland's Chief Economist Refuses to Say the City Is in a Recession
+2026-12-21,us,growth_labor,stressed,0.0979,kansaspublicradio.org,Kansas cyberattack leaves some people waiting even longer for unemployment payments
+2026-12-21,us,growth_labor,stressed,0.0545,noticiassin.com,Clientelismo frena las reformas para duplicar el PIB
+2026-12-21,us,inflation,calm,0.0033,greenevillesun.com,Inflation and how consumers feel about the economy remain the big focus this week
+2026-12-21,us,inflation,calm,0.0216,mvariety.com,"Shares climb in Asia, traders wary on Nvidia, inflation"
+2026-12-21,us,inflation,calm,0.0303,adn.com,Opinion: What it would take to make Alaska's cost of living less extreme
+2026-12-21,us,inflation,stressed,0.0303,adn.com,Opinion: What it would take to make Alaska's cost of living less extreme
+2026-12-21,us,inflation,stressed,0.0216,mvariety.com,"Shares climb in Asia, traders wary on Nvidia, inflation"
+2026-12-21,us,inflation,stressed,0.0033,greenevillesun.com,Inflation and how consumers feel about the economy remain the big focus this week
+2026-12-21,us,monetary_policy,calm,-0.0312,933thedrive.com,"BOJ to raise rates to 2.0% next year then pause, ex-central bank policymaker says"
+2026-12-21,us,monetary_policy,calm,0.0030,wiky.com,Fate of Fed's rate-projection chart uncertain as Warsh retools public communications | 104.1 WIKY
+2026-12-21,us,monetary_policy,calm,0.0132,wafb.com,Student loan borrowers have 10 days to lock in 1% interest rate reduction
+2026-12-21,us,monetary_policy,stressed,0.0259,aol.com,The Fed Is Raising Rates. 3 Stocks That Could Benefit in 2027.
+2026-12-21,us,monetary_policy,stressed,0.0132,wafb.com,Student loan borrowers have 10 days to lock in 1% interest rate reduction
+2026-12-21,us,monetary_policy,stressed,0.0030,wiky.com,Fate of Fed's rate-projection chart uncertain as Warsh retools public communications | 104.1 WIKY
+2026-12-21,us,trade_tariffs,calm,-0.0673,theepochtimes.com,Trump Admin Agrees to Expand Tariff Refunds to Certain Importers
+2026-12-21,us,trade_tariffs,calm,-0.0432,kurv.com,Senate Passes Bipartisan AI Chip Export Controls – 710am KURV
+2026-12-21,us,trade_tariffs,calm,-0.0190,diariolasamericas.com,Venezuela vuelve al Sistema de Preferencias de la UE y tendrá rebaja de aranceles desde enero
+2026-12-21,us,trade_tariffs,stressed,0.0808,talkingpointsmemo.com,Nvidia Chip Smuggling Scandal Makes Odd Bedfellows as Senate Rushes Through Bipartisan Export Control Package
+2026-12-21,us,trade_tariffs,stressed,0.0636,hawaiinewsnow.com,Costco tariff refunds are funding price cuts on these popular products
+2026-12-21,us,trade_tariffs,stressed,0.0619,reviewjournal.com,Costco to lower prices on some items after massive tariff refund | Nation and World
