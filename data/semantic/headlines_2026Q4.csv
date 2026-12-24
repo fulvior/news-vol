@@ -6659,3 +6659,87 @@ date,region,topic,kind,tone,source,title
 2026-12-22,us,trade_tariffs,stressed,0.0979,iowapublicradio.org,China warns of countermeasures if U.S. enacts Congress' AI export controls
 2026-12-22,us,trade_tariffs,stressed,0.0930,mvariety.com,Wall Street falls as chip export curbs jolt AI trade
 2026-12-22,us,trade_tariffs,stressed,0.0906,cnbc.com,"AI export curbs hit global chip stocks, spark diplomatic pushback"
+2026-12-23,europe,energy,calm,-0.0120,finanzen.net,Ölpreis fällt: Keine konkreten Pläne für neue Angriffe auf Iran
+2026-12-23,europe,energy,calm,-0.0106,independent.co.uk,Americans can save money on energy bills this winter using the '40% rule'
+2026-12-23,europe,energy,calm,0.0057,ilgiorno.it,"Idroelettrico, rivolta contro l'articolo 78. Il presidente di A2A: ""È un esproprio, non taglierà le bollette"""
+2026-12-23,europe,energy,stressed,0.0393,quotidiano.net,Meloni in trincea su energia e bollette. È già corsa elettorale
+2026-12-23,europe,energy,stressed,0.0289,ilgiornale.it,"Allarme caro energia. Arvedi, stop a Terni"
+2026-12-23,europe,energy,stressed,0.0262,parisguardian.com,"Rupee likely to weaken towards 93.20 as strong dollar, crude oil above USD 90 weigh: UBI"
+2026-12-23,europe,equity_markets,calm,-0.1549,unternehmen-heute.de,Börse - Dax legt deutlich zu - Hoffnung auf Rekorde zum Jahresende
+2026-12-23,europe,equity_markets,calm,-0.1400,finanznachrichten.de,US-Börsen legen zu - Ölpreis sinkt deutlich
+2026-12-23,europe,equity_markets,calm,-0.1227,ansa.it,"Borsa: l'Europa migliora con Wall Street, dati incoraggianti, Milano +1,1% - Ultima ora"
+2026-12-23,europe,equity_markets,stressed,0.0650,pambianconews.com,La moda in Borsa archivia un anno controcorrente. Gelata per il lusso
+2026-12-23,europe,equity_markets,stressed,0.0372,finanzen.net,Tesla-Aktie verliert an der NASDAQ: Bundeskartellamt erlaubt Kauf von Maschinenbauer Emag
+2026-12-23,europe,equity_markets,stressed,0.0316,boersennews.de,"DAX vor 26.000 Punkten, Nasdaq unter Druck: Platzt heute die Weihnachtsrally?"
+2026-12-23,europe,geopolitics,calm,-0.0815,welt.de,"USA und Israel: Iran-Krieg, Hamas in Gaza, US-Finanzhilfen – So lief das Treffen zwischen Trump und Eisenkot"
+2026-12-23,europe,geopolitics,calm,-0.0693,handelsblatt.com,USA und Israel: Trump bei Eisenkot-Treffen: Keinen konkreten Plan zu Iran
+2026-12-23,europe,geopolitics,calm,-0.0627,dna.fr,"États-Unis. Guerre en Iran, Gaza, tensions en Israël... Ce qu'il faut retenir de la rencontre entre Trump et Eisenkot"
+2026-12-23,europe,geopolitics,stressed,0.1767,bfmtv.com,"Frappes meurtrières en Ukraine, drones abattus par la Russie... À quelques heures de la trêve de Noël, une nouvelle poussée de fièvre"
+2026-12-23,europe,geopolitics,stressed,0.1647,internazionale.it,Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire
+2026-12-23,europe,geopolitics,stressed,0.1572,abendblatt.de,Explosionen in Serbien: Neue Details zur Ursache – Brisanter Verdacht gegen Russland
+2026-12-23,europe,growth_labor,calm,-0.1283,elmundo.es,"El PIB crece un 0,7% en verano, una décima más de lo esperado, apoyado en el gasto público"
+2026-12-23,europe,growth_labor,calm,-0.1237,europapress.tv,"El PIB creció un 0,7% en verano, una décima más de lo esperado"
+2026-12-23,europe,growth_labor,calm,-0.1079,diariodeavila.es,"El PIB creció un 0,7% en el tercer trimestre | Noticias Diario de Ávila"
+2026-12-23,europe,growth_labor,stressed,0.0572,corrieredelveneto.corriere.it,"Crisi aziendali, Electrolux avvia i licenziamenti: da gennaio 2027 sono 172 gli impiegati in uscita"
+2026-12-23,europe,growth_labor,stressed,0.0340,teleborsa.it,"Usa, le richieste di sussidio alla disoccupazione restano stabili a 181mila unità"
+2026-12-23,europe,growth_labor,stressed,-0.0000,ilfattoquotidiano.it,"Zelensky firma il bilancio dell'Ucraina: 100 miliardi di euro alla Difesa, il 43,5% del Pil"
+2026-12-23,europe,inflation,calm,-0.0519,abcbourse.com,L'Europe poursuit sur sa bonne lancée après l'inflation aux Etats-Unis
+2026-12-23,europe,inflation,calm,-0.0480,abcbourse.com,USA: Wall Street évolue en hausse après l'inflation et le PIB américain
+2026-12-23,europe,inflation,calm,-0.0444,expansion.com,"El índice favorito de la Fed para seguir la inflación sube al 3,8% en noviembre"
+2026-12-23,europe,inflation,stressed,0.0592,bbc.co.uk,Cost of living squeeze hitting Sussex foodbank donations
+2026-12-23,europe,inflation,stressed,0.0286,finanza.lastampa.it,"Usa, inflazione ""core"" accelera ai massimi degli ultimi tre anni"
+2026-12-23,europe,inflation,stressed,0.0075,teleborsa.it,Apertura in verde a Wall Street dopo i dati sull'inflazione
+2026-12-23,europe,monetary_policy,calm,-0.0346,expansion.com,"El índice favorito de la Fed para seguir la inflación sube al 3,8% en noviembre"
+2026-12-23,europe,monetary_policy,calm,-0.0195,jerseyeveningpost.com,Interest rates take centre stage - Jersey Evening Post
+2026-12-23,europe,monetary_policy,calm,-0.0132,unternehmen-heute.de,Hessen - EZB-Direktorin sieht Risiken durch KI und Staatsverschuldung
+2026-12-23,europe,monetary_policy,stressed,0.0324,kreiszeitung.de,KI als Gefahr für den Zahlungsverkehr: EZB rät zur Notfall-Bargeldreserve
+2026-12-23,europe,monetary_policy,stressed,0.0217,ksta.de,EZB-Warnung: KI als Gefahr für Zahlungsverkehr | Kölner Stadt-Anzeiger
+2026-12-23,europe,monetary_policy,stressed,0.0190,notiziegeopolitiche.net,"Serbia, gli studenti che hanno battuto Vučić scelgono il premier: è l'ex governatore della banca centrale Šoškić – Notizie Geopolitiche"
+2026-12-23,europe,trade_tariffs,calm,-0.0935,finanznachrichten.de,"Germany finalizes grid tariff reform, keeps battery storage deadline"
+2026-12-23,europe,trade_tariffs,calm,0.0064,agrodigital.com,La UE lleva a China ante la OMC por los aranceles lácteos
+2026-12-23,europe,trade_tariffs,calm,0.0202,independent.co.uk,Britain 'could veto' Argentina joining trade deal over Falklands stance
+2026-12-23,europe,trade_tariffs,stressed,0.1375,ilsole24ore.com,"Legge sui chip, Trump avverte: c'è il rischio di una guerra commerciale globale"
+2026-12-23,europe,trade_tariffs,stressed,0.1037,aol.co.uk,China reportedly considering rare earth export ban after US curbs on AI chips
+2026-12-23,europe,trade_tariffs,stressed,0.0202,independent.co.uk,Britain 'could veto' Argentina joining trade deal over Falklands stance
+2026-12-23,us,energy,calm,-0.0759,mooseradio.com,Montana Gas Prices Dip Ahead Of Holiday Travel Season
+2026-12-23,us,energy,calm,-0.0598,econotimes.com,WTI Crude Falls 4% Intraday to $81.14 a Barrel on Dec. 23
+2026-12-23,us,energy,calm,-0.0535,thetrucker.com,Diesel prices continue its free fall
+2026-12-23,us,energy,stressed,0.1045,seekingalpha.com,"Oil prices pop 3%-plus as attacks on shipping, infrastructure spread across Persian Gulf"
+2026-12-23,us,energy,stressed,0.0383,wapt.com,"$3.00 is most common gas price nationwide, as holiday travelers hit the road"
+2026-12-23,us,energy,stressed,0.0262,neworleanssun.com,"Rupee likely to weaken towards 93.20 as strong dollar, crude oil above USD 90 weigh: UBI"
+2026-12-23,us,equity_markets,calm,-0.1689,bignewsnetwork.com,Wall Street continues higher Wednesday despite strong economic data
+2026-12-23,us,equity_markets,calm,-0.0948,247wallst.com,FTSE 100 Edges Up at the Open on Christmas Eve Eve
+2026-12-23,us,equity_markets,calm,-0.0784,euronews.com,Europäische Börsen legen zu trotz US-Plänen für China-Chipauflagen für Verbündete
+2026-12-23,us,equity_markets,stressed,0.1102,rockymounttelegram.com,"World shares are mixed after chip stocks sank on Wall Street, while Brent crude falls 3%"
+2026-12-23,us,equity_markets,stressed,0.0760,zerohedge.com,Pot Stocks Tumble As DEA's Chief Judge Breaks With Trump On Marijuana
+2026-12-23,us,equity_markets,stressed,0.0680,aol.com,The Next Big Stock Market Winner May Not Be Who You Think
+2026-12-23,us,geopolitics,calm,-0.1124,rockymounttelegram.com,"Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks"
+2026-12-23,us,geopolitics,calm,-0.1075,10news.com,"Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria"
+2026-12-23,us,geopolitics,calm,-0.0989,wttf.com,"Trump and Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks"
+2026-12-23,us,geopolitics,stressed,0.2043,massachusettssun.com,"Kyiv, Zaporizhzhia hit by deadly Russian attacks"
+2026-12-23,us,geopolitics,stressed,0.1642,kvia.com,Incessant Russian bombardment turns major Ukrainian city into 'a living hell'
+2026-12-23,us,geopolitics,stressed,0.1606,kxly920.com,"Ballistic missile attack in Kyiv leaves 5 injured, residential buildings damaged"
+2026-12-23,us,growth_labor,calm,-0.0499,the-messenger.com,"U.S. inflation up 3.8% in November, GDP 3.4%"
+2026-12-23,us,growth_labor,calm,-0.0432,lufkindailynews.com,US third-quarter GDP growth unrevised at 4.3%
+2026-12-23,us,growth_labor,calm,-0.0153,orlandoecho.com,"US weekly jobless claims hold steady at 181,000"
+2026-12-23,us,growth_labor,stressed,0.0934,fox17.com,"Council members request special meeting with MAC to discuss NES disconnections, layoffs"
+2026-12-23,us,growth_labor,stressed,0.0546,aol.com,"If a Recession Hits in 2027, Here's How Long It Could Take for the Markets to Recover"
+2026-12-23,us,growth_labor,stressed,0.0496,cerescourier.com,"County's CPS faces social worker layoffs, increased caseloads amid budget shortfall"
+2026-12-23,us,inflation,calm,-0.0489,the-messenger.com,"U.S. inflation up 3.8% in November, GDP 3.4%"
+2026-12-23,us,inflation,calm,-0.0391,lufkindailynews.com,Monthly US inflation slows as expected in November
+2026-12-23,us,inflation,calm,-0.0371,orlandoecho.com,US inflation stands at 3.8% in November as consumer spending picks up
+2026-12-23,us,inflation,stressed,0.0552,ibtimes.com,Markets Shake Off Higher-Than-Expected Inflation Gauge. Stocks Climb.
+2026-12-23,us,inflation,stressed,0.0482,newschannel9.com,Inflation proves increasingly difficult to tame despite falling energy prices
+2026-12-23,us,inflation,stressed,0.0437,ibtimes.com,The Fed's Preferred Inflation Gauge Was Higher Than Expected. Odds of a Rate Hike Climbed.
+2026-12-23,us,monetary_policy,calm,-0.1296,northplattebulletin.com,Gov. decides to delay rate cuts for developmental disability services
+2026-12-23,us,monetary_policy,calm,-0.0323,aol.com,"Seven months in, economists grade Kevin Warsh's start as Fed chairman"
+2026-12-23,us,monetary_policy,calm,-0.0322,rttnews.com,BoJ Minutes: Economy Stronger But May Need More Support
+2026-12-23,us,monetary_policy,stressed,0.0799,cerescourier.com,Interest rate hike could impact local real estate market
+2026-12-23,us,monetary_policy,stressed,0.0698,ibtimes.com,The Fed's Preferred Inflation Gauge Was Higher Than Expected. Odds of a Rate Hike Climbed.
+2026-12-23,us,monetary_policy,stressed,0.0561,savejersey.com,"Sherrill dark money group is spending money to convince N.J. residents she ""froze rate hikes"" -"
+2026-12-23,us,trade_tariffs,calm,-0.0969,clickorlando.com,Trump administration says the US and China have agreed to extend their trade truce for 6 months
+2026-12-23,us,trade_tariffs,calm,-0.0697,newdelhitimes.com,US Congress sends advanced chip export controls package to president after unanimous House vote
+2026-12-23,us,trade_tariffs,calm,-0.0623,bostonglobe.com,"US and China extend trade truce, Trump administration says"
+2026-12-23,us,trade_tariffs,stressed,0.1311,dailyrepublic.com,"Commentary: From wealth taxes to tariffs, we're doomed to repeat bad policy | Economics"
+2026-12-23,us,trade_tariffs,stressed,0.1169,channelnewsasia.com,Trump warns AI chip export curbs could spark 'large-scale trade war and worse'
+2026-12-23,us,trade_tariffs,stressed,0.1062,foxbusiness.com,Trump warns chips bill could spark trade war and hammer chip stocks
