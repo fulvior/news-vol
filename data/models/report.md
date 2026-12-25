@@ -2,32 +2,32 @@
 
 ## VIX
 
-**Explain** (2019-09-23 to 2026-12-23, 1796 days)
+**Explain** (2019-09-23 to 2026-12-24, 1797 days)
 
 | Model | R² | Gain over baseline | News jointly zero, p (HAC Wald) | Out-of-sample R² vs baseline | DM p (MSE) | DM p (QLIKE) |
 |---|---|---|---|---|---|---|
 | LHAR baseline | 0.9304 | – | – | – | – | – |
-| LHAR + attention | 0.9318 | +0.0014 | 0.0093 | – | – | – |
+| LHAR + attention | 0.9318 | +0.0014 | 0.0089 | – | – | – |
 | LHAR + attention + tone | 0.9463 | +0.0159 | 0.0000 | – | – | – |
 | LHAR + attention, tone, dispersion, novelty | 0.9469 | +0.0165 | 0.0000 | – | – | – |
-| LHAR + attention + tone, without equity-market news | 0.9327 | +0.0023 | 0.0000 | – | – | – |
+| LHAR + attention + tone, without equity-market news | 0.9328 | +0.0023 | 0.0000 | – | – | – |
 | LHAR + GDELT theme shares and tone | 0.9352 | +0.0048 | 0.0000 | – | – | – |
 
 Main model, news coefficients significant after Holm adjustment (log volatility per standard deviation of the regressor):
 
-- inflation attention: -0.0071 (95% bootstrap -0.0113 to -0.0018)
-- equity_markets tone: +0.0395 (95% bootstrap +0.0336 to +0.0458)
+- inflation attention: -0.0071 (95% bootstrap -0.0112 to -0.0017)
+- equity_markets tone: +0.0395 (95% bootstrap +0.0338 to +0.0463)
 
-**Forecast** (2019-09-23 to 2026-12-23, 1799 days)
+**Forecast** (2019-09-23 to 2026-12-24, 1800 days)
 
 | Model | R² | Gain over baseline | News jointly zero, p (HAC Wald) | Out-of-sample R² vs baseline | DM p (MSE) | DM p (QLIKE) |
 |---|---|---|---|---|---|---|
 | LHAR baseline | 0.9308 | – | – | – | – | – |
-| LHAR + attention | 0.9311 | +0.0003 | 0.4851 | -0.0092 | 0.888 | 0.965 |
-| LHAR + attention + tone | 0.9316 | +0.0009 | 0.0505 | -0.0153 | 0.921 | 0.960 |
-| LHAR + attention, tone, dispersion, novelty | 0.9329 | +0.0021 | 0.0004 | -0.0404 | 0.999 | 0.997 |
-| LHAR + attention + tone, without equity-market news | 0.9315 | +0.0007 | 0.0504 | -0.0143 | 0.936 | 0.962 |
-| LHAR + GDELT theme shares and tone | 0.9314 | +0.0006 | 0.3682 | -0.0341 | 0.997 | 1.000 |
+| LHAR + attention | 0.9311 | +0.0003 | 0.4703 | -0.0091 | 0.885 | 0.964 |
+| LHAR + attention + tone | 0.9316 | +0.0009 | 0.0454 | -0.0151 | 0.919 | 0.959 |
+| LHAR + attention, tone, dispersion, novelty | 0.9329 | +0.0021 | 0.0003 | -0.0399 | 0.999 | 0.997 |
+| LHAR + attention + tone, without equity-market news | 0.9315 | +0.0007 | 0.0452 | -0.0141 | 0.934 | 0.962 |
+| LHAR + GDELT theme shares and tone | 0.9314 | +0.0006 | 0.3660 | -0.0342 | 0.997 | 1.000 |
 
 Main model, news coefficients significant after Holm adjustment (log volatility per standard deviation of the regressor):
 
@@ -67,36 +67,36 @@ Main model, news coefficients significant after Holm adjustment (log volatility 
 
 ## S&P 500 realized volatility
 
-**Explain** (2019-09-23 to 2026-12-23, 1796 days)
+**Explain** (2019-09-23 to 2026-12-24, 1797 days)
 
 | Model | R² | Gain over baseline | News jointly zero, p (HAC Wald) | Out-of-sample R² vs baseline | DM p (MSE) | DM p (QLIKE) |
 |---|---|---|---|---|---|---|
-| LHAR baseline | 0.5194 | – | – | – | – | – |
-| LHAR + attention | 0.5339 | +0.0145 | 0.0000 | – | – | – |
-| LHAR + attention + tone | 0.5805 | +0.0610 | 0.0000 | – | – | – |
-| LHAR + attention, tone, dispersion, novelty | 0.5891 | +0.0697 | 0.0000 | – | – | – |
-| LHAR + attention + tone, without equity-market news | 0.5346 | +0.0152 | 0.0000 | – | – | – |
-| LHAR + GDELT theme shares and tone | 0.5586 | +0.0392 | 0.0000 | – | – | – |
+| LHAR baseline | 0.5190 | – | – | – | – | – |
+| LHAR + attention | 0.5335 | +0.0145 | 0.0000 | – | – | – |
+| LHAR + attention + tone | 0.5802 | +0.0611 | 0.0000 | – | – | – |
+| LHAR + attention, tone, dispersion, novelty | 0.5888 | +0.0697 | 0.0000 | – | – | – |
+| LHAR + attention + tone, without equity-market news | 0.5345 | +0.0155 | 0.0000 | – | – | – |
+| LHAR + GDELT theme shares and tone | 0.5582 | +0.0392 | 0.0000 | – | – | – |
 
 Main model, news coefficients significant after Holm adjustment (log volatility per standard deviation of the regressor):
 
-- monetary_policy attention: +0.0405 (95% bootstrap +0.0238 to +0.0609)
-- equity_markets tone: +0.1348 (95% bootstrap +0.1146 to +0.1553)
+- monetary_policy attention: +0.0406 (95% bootstrap +0.0244 to +0.0607)
+- equity_markets tone: +0.1347 (95% bootstrap +0.1131 to +0.1552)
 
-**Forecast** (2019-09-23 to 2026-12-23, 1799 days)
+**Forecast** (2019-09-23 to 2026-12-24, 1800 days)
 
 | Model | R² | Gain over baseline | News jointly zero, p (HAC Wald) | Out-of-sample R² vs baseline | DM p (MSE) | DM p (QLIKE) |
 |---|---|---|---|---|---|---|
-| LHAR baseline | 0.5185 | – | – | – | – | – |
-| LHAR + attention | 0.5222 | +0.0037 | 0.0262 | -0.0040 | 0.748 | 0.002 |
-| LHAR + attention + tone | 0.5324 | +0.0139 | 0.0000 | +0.0110 | 0.143 | 0.000 |
-| LHAR + attention, tone, dispersion, novelty | 0.5371 | +0.0187 | 0.0000 | -0.0089 | 0.756 | 0.117 |
-| LHAR + attention + tone, without equity-market news | 0.5248 | +0.0063 | 0.0232 | -0.0055 | 0.752 | 0.054 |
-| LHAR + GDELT theme shares and tone | 0.5316 | +0.0132 | 0.0000 | -0.0136 | 0.838 | 0.895 |
+| LHAR baseline | 0.5181 | – | – | – | – | – |
+| LHAR + attention | 0.5217 | +0.0036 | 0.0299 | -0.0043 | 0.763 | 0.002 |
+| LHAR + attention + tone | 0.5320 | +0.0139 | 0.0000 | +0.0109 | 0.146 | 0.000 |
+| LHAR + attention, tone, dispersion, novelty | 0.5368 | +0.0187 | 0.0000 | -0.0090 | 0.757 | 0.117 |
+| LHAR + attention + tone, without equity-market news | 0.5244 | +0.0063 | 0.0220 | -0.0054 | 0.749 | 0.054 |
+| LHAR + GDELT theme shares and tone | 0.5310 | +0.0129 | 0.0000 | -0.0143 | 0.851 | 0.898 |
 
 Main model, news coefficients significant after Holm adjustment (log volatility per standard deviation of the regressor):
 
-- equity_markets tone: +0.0610 (95% bootstrap +0.0312 to +0.0873)
+- equity_markets tone: +0.0608 (95% bootstrap +0.0298 to +0.0896)
 
 ## EURO STOXX 50 realized volatility
 

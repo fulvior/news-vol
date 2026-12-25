@@ -6743,3 +6743,79 @@ date,region,topic,kind,tone,source,title
 2026-12-23,us,trade_tariffs,stressed,0.1311,dailyrepublic.com,"Commentary: From wealth taxes to tariffs, we're doomed to repeat bad policy | Economics"
 2026-12-23,us,trade_tariffs,stressed,0.1169,channelnewsasia.com,Trump warns AI chip export curbs could spark 'large-scale trade war and worse'
 2026-12-23,us,trade_tariffs,stressed,0.1062,foxbusiness.com,Trump warns chips bill could spark trade war and hammer chip stocks
+2026-12-24,europe,energy,calm,-0.0367,leparisien.fr,Prix des carburants dans les Yvelines : où trouver les stations les moins chères ce jeudi 24 décembre ?
+2026-12-24,europe,energy,calm,-0.0081,affaritaliani.it,Tredicesima e bollette d'inverno: come pianificare la spesa di luce e gas della famiglia
+2026-12-24,europe,energy,calm,-0.0043,dailyrecord.co.uk,New calls for extra £250 energy bill support for low income households this winter
+2026-12-24,europe,energy,stressed,0.0779,banglamirrornews.com,Crude bomb explodes outside employment minister's Sylhet home
+2026-12-24,europe,energy,stressed,0.0198,infranken.de,"Spritpreise 2027: ADAC-Prognose für Diesel, E10 und Preisdeckel"
+2026-12-24,europe,energy,stressed,-0.0043,dailyrecord.co.uk,New calls for extra £250 energy bill support for low income households this winter
+2026-12-24,europe,equity_markets,calm,-0.1555,teleborsa.it,Wall Street positiva in una seduta più breve
+2026-12-24,europe,equity_markets,calm,-0.1357,finanzen.net,Gewinne in New York: S&P 500 schlussendlich stärker
+2026-12-24,europe,equity_markets,calm,-0.1167,bolsamania.com,El Ibex 35 encadena seis sesiones al alza y consolida los 19.500 puntos
+2026-12-24,europe,equity_markets,stressed,0.0874,negocios.com,"Trump sopesa una operación extrema en Cuba, alerta al Dow Jones: ¿se avecina una ruptura en la tregua global?"
+2026-12-24,europe,equity_markets,stressed,0.0431,finanzas.com,El dólar borra la ventaja del IBEX 35 frente a Wall Street
+2026-12-24,europe,equity_markets,stressed,0.0359,stock-world.de,"Dow Jones: Waffenruhe verlängert, Gefahr gebannt?"
+2026-12-24,europe,geopolitics,calm,-0.1219,laverdad.es,Sánchez reaparece para felicitar la Navidad a las tropas españolas en el exterior: «Ha sido un honor»
+2026-12-24,europe,geopolitics,calm,-0.1004,larazon.es,"Sánchez se despide de las tropas en el extranjero en su último mensaje navideño: ""Ha sido un inmenso honor"""
+2026-12-24,europe,geopolitics,calm,-0.0999,lasexta.com,"Sánchez se despide de las tropas españolas en el exterior: ""Ha sido un inmenso honor"""
+2026-12-24,europe,geopolitics,stressed,0.1670,internazionale.it,"Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire"
+2026-12-24,europe,geopolitics,stressed,0.1592,granadahoy.com,Ucrania y Rusia intensifican los ataques aéreos horas antes de la tregua de Navidad
+2026-12-24,europe,geopolitics,stressed,0.1346,n-tv.de,Ukraine-Krieg im Liveticker: +++ 16:13 Stromausfälle an Heiligabend in Kiew und fünf weiteren Gebieten nach russischen Angriffen +++
+2026-12-24,europe,growth_labor,calm,0.0220,drweb.de,Zalando Erfurt: knapp 700 Ex-Beschäftigte arbeitslos
+2026-12-24,europe,growth_labor,calm,0.0442,franceinfo.fr,"Usines à l'arrêt, chômage partiel… Pourquoi Stellantis met-il un coup de frein à sa production ?"
+2026-12-24,europe,growth_labor,calm,0.0510,romfordrecorder.co.uk,Hovis plans 160 job cuts with Dagenham bakery workers at risk
+2026-12-24,europe,growth_labor,stressed,0.0510,romfordrecorder.co.uk,Hovis plans 160 job cuts with Dagenham bakery workers at risk
+2026-12-24,europe,growth_labor,stressed,0.0442,franceinfo.fr,"Usines à l'arrêt, chômage partiel… Pourquoi Stellantis met-il un coup de frein à sa production ?"
+2026-12-24,europe,growth_labor,stressed,0.0220,drweb.de,Zalando Erfurt: knapp 700 Ex-Beschäftigte arbeitslos
+2026-12-24,europe,inflation,calm,-0.0051,nicematin.com,« On en a pour 600 euros de courses » : quel sera le menu du réveillon de l'inflation sur la Côte d'Azur ?
+2026-12-24,europe,inflation,calm,0.0178,n-tv.de,US-Teuerungsrate bleibt hoch: Ölpreisrutsch und Chip-Werte beflügeln die Wall Street vor Weihnachten
+2026-12-24,europe,inflation,stressed,0.0178,n-tv.de,US-Teuerungsrate bleibt hoch: Ölpreisrutsch und Chip-Werte beflügeln die Wall Street vor Weihnachten
+2026-12-24,europe,inflation,stressed,-0.0051,nicematin.com,« On en a pour 600 euros de courses » : quel sera le menu du réveillon de l'inflation sur la Côte d'Azur ?
+2026-12-24,europe,monetary_policy,calm,-0.0126,elconfidencial.com,"Schnabel admite que el BCE tardó en reconocer las presiones inflacionistas: ""Fue un error"""
+2026-12-24,europe,monetary_policy,calm,0.0112,larazon.es,"Xavi Abat avisa: ""Si tienes hipoteca variable tu próxima cuota podría subir 90 euros al mes"" tras la subida de tipos del BCE al 2,75%"
+2026-12-24,europe,monetary_policy,stressed,0.0112,larazon.es,"Xavi Abat avisa: ""Si tienes hipoteca variable tu próxima cuota podría subir 90 euros al mes"" tras la subida de tipos del BCE al 2,75%"
+2026-12-24,europe,monetary_policy,stressed,-0.0126,elconfidencial.com,"Schnabel admite que el BCE tardó en reconocer las presiones inflacionistas: ""Fue un error"""
+2026-12-24,europe,trade_tariffs,calm,-0.0609,freiepresse.de,Trump: Handelsstreit-Pause mit China sechs Monate verlängert
+2026-12-24,europe,trade_tariffs,calm,-0.0591,onvista.de,ROUNDUP/Trump: Handelsstreit-Pause mit China sechs Monate verlängert
+2026-12-24,europe,trade_tariffs,calm,-0.0582,onvista.de,WDH/Trump: Handelsstreit-Pause mit China sechs Monate verlängert
+2026-12-24,europe,trade_tariffs,stressed,0.0203,tg.la7.it,"Trump e Xi, tregua sui dazi prorogata fino a luglio 2027: resta lo scontro sui chip"
+2026-12-24,europe,trade_tariffs,stressed,0.0154,tgcom24.mediaset.it,"Dazi, Usa e Cina prorogano tregua commerciale fino a luglio"
+2026-12-24,europe,trade_tariffs,stressed,-0.0039,gea.de,USA verlängern Pause im Zollstreit mit China um sechs Monate - Wirtschafts-Nachrichten - Reutlinger General-Anzeiger
+2026-12-24,us,energy,calm,-0.0391,rttnews.com,Oil Prices Subdued After Sharp Losses
+2026-12-24,us,energy,calm,-0.0053,seekingalpha.com,Oil prices slide after Trump rules out near-term strikes on Iran
+2026-12-24,us,energy,calm,0.0383,kmbc.com,"$3.00 is most common gas price nationwide, as holiday travelers hit the road"
+2026-12-24,us,energy,stressed,0.0383,kmbc.com,"$3.00 is most common gas price nationwide, as holiday travelers hit the road"
+2026-12-24,us,energy,stressed,-0.0053,seekingalpha.com,Oil prices slide after Trump rules out near-term strikes on Iran
+2026-12-24,us,energy,stressed,-0.0391,rttnews.com,Oil Prices Subdued After Sharp Losses
+2026-12-24,us,equity_markets,calm,-0.0957,idahostatejournal.com,US stocks rise to the finish of a second straight winning week
+2026-12-24,us,equity_markets,calm,-0.0772,investors.com,Stock Market Holds Out Hope For Q4 Earnings Season Catalyst | Investor's Business Daily
+2026-12-24,us,equity_markets,calm,-0.0498,hngnews.com,"US stocks rise in their final, abbreviated day of trading for the week"
+2026-12-24,us,equity_markets,stressed,0.1133,breitbart.com,"Wall Street, Banks Fear AI-Powered Cyber Attacks in 2027"
+2026-12-24,us,equity_markets,stressed,0.0800,fool.com,Prediction: The S&P 500 Will End 2027 at This Level (Hint: AI Stocks Will Decide It)
+2026-12-24,us,equity_markets,stressed,0.0733,fool.com,Is the Stock Market Overvalued Heading Into 2027? Here's What the Data Suggests.
+2026-12-24,us,geopolitics,calm,-0.1203,catholicworldreport.com,"Pope Leo XIV speaks with Zelenskyy, voices hope for lasting ceasefire"
+2026-12-24,us,geopolitics,calm,-0.1153,telesurtv.net,Rusia aboga diálogo regional sin injerencia extranjera en Oriente Medio
+2026-12-24,us,geopolitics,calm,-0.0957,almomento.net,Trump anuncia prórroga seis meses a tregua comercial con China
+2026-12-24,us,geopolitics,stressed,0.2043,bostonstar.com,"Kyiv, Zaporizhzhia hit by deadly Russian attacks"
+2026-12-24,us,geopolitics,stressed,0.1606,chicagotribune.com,Finnish fighter jets shoot down suspected drone or missile
+2026-12-24,us,geopolitics,stressed,0.1538,theyeshivaworld.com,DEADLY SABOTAGE: Western Officials Suspect Russia Behind Drone Attack On Serbian Explosives Plant
+2026-12-24,us,growth_labor,calm,-0.1402,rttnews.com,Dutch Q3 GDP Growth Revised Higher
+2026-12-24,us,growth_labor,stressed,-0.1402,rttnews.com,Dutch Q3 GDP Growth Revised Higher
+2026-12-24,us,inflation,calm,-0.0269,neworleanssun.com,Fed may have less room for further rate hikes in 2027 as tighter financial conditions cool inflation: Morgan Stanley
+2026-12-24,us,inflation,calm,-0.0206,933thedrive.com,Japan's key services inflation stays elevated in November
+2026-12-24,us,inflation,calm,-0.0120,zerohedge.com,"US stocks gained amid tech strength and despite hot-leaning PCE data, while US and China also extended the trade truce by six months - Newsquawk Daily Asia-Pac Market Open"
+2026-12-24,us,inflation,stressed,0.0571,listverse.com,Top 10 Worst Instances Of Inflation
+2026-12-24,us,inflation,stressed,0.0496,nypost.com,NYC's prices grew much faster than US average — but one city's inflation was even worse
+2026-12-24,us,inflation,stressed,0.0478,euronews.com,"Year after Syria cuts two zeros, new pound weakens as inflation hits 38%"
+2026-12-24,us,monetary_policy,calm,-0.0129,newsitem.com,"Fed chairman leads the Fed for Main Street, not Wall Street"
+2026-12-24,us,monetary_policy,calm,-0.0042,econotimes.com,Bank of Japan to Release Quarterly Bond Purchase Schedule on Dec. 25
+2026-12-24,us,monetary_policy,calm,-0.0037,laosnews.net,Thai central bank calls for stronger defenses against AI-driven cyberattacks
+2026-12-24,us,monetary_policy,stressed,0.0554,massachusettssun.com,"""Biggest problem isn't China, it's the Fed"": Trump escalates clash with central bank over interest rate hikes"
+2026-12-24,us,monetary_policy,stressed,0.0428,massachusettssun.com,Gold heads for weekly dip as Fed rate-hike bets weigh
+2026-12-24,us,monetary_policy,stressed,0.0394,zerohedge.com,"""Accelerating To A Cliff"": TS Lombard Sees One Last Risk-On Year Before The Fed, China And A Worker Shortage Collide With The AI Boom"
+2026-12-24,us,trade_tariffs,calm,-0.1078,koco.com,"Trump administration says the US, China have agreed to extend their trade truce"
+2026-12-24,us,trade_tariffs,calm,-0.1017,wsls.com,Trump administration says the US and China agree to extend their trade truce for 6 months
+2026-12-24,us,trade_tariffs,calm,-0.1015,wuwf.org,U.S. and China agree to extend their trade truce for 6 months
+2026-12-24,us,trade_tariffs,stressed,0.1021,nola.com,"Tariffs, shipping costs challenge Mardi Gras throws company | Business News"
+2026-12-24,us,trade_tariffs,stressed,0.0980,upnorthlive.com,"Chip export restrictions could trigger trade war and rattle stocks, Trump warns"
+2026-12-24,us,trade_tariffs,stressed,0.0841,fool.com,Nvidia May Have a Big Problem (And No It Has Nothing to Do With the Jensen Huang Scandal or Violating Export Controls)
