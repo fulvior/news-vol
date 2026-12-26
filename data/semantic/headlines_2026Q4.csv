@@ -6819,3 +6819,71 @@ date,region,topic,kind,tone,source,title
 2026-12-24,us,trade_tariffs,stressed,0.1021,nola.com,"Tariffs, shipping costs challenge Mardi Gras throws company | Business News"
 2026-12-24,us,trade_tariffs,stressed,0.0980,upnorthlive.com,"Chip export restrictions could trigger trade war and rattle stocks, Trump warns"
 2026-12-24,us,trade_tariffs,stressed,0.0841,fool.com,Nvidia May Have a Big Problem (And No It Has Nothing to Do With the Jensen Huang Scandal or Violating Export Controls)
+2026-12-25,europe,energy,calm,-0.0388,leparisien.fr,Prix des carburants dans les Yvelines : où trouver les stations les moins chères ce vendredi 25 décembre ?
+2026-12-25,europe,energy,calm,-0.0103,lr-online.de,"Strompreis in Hoyerswerda: Stromsteuer sinkt, was VBH-Kunden 2027 wirklich sparen"
+2026-12-25,europe,energy,calm,0.0034,tg24.sky.it,"Decreto Bollette, cosa cambia da gennaio 2027 con il price cap al prezzo del gas?"
+2026-12-25,europe,energy,stressed,0.0526,wa.de,Iran-Krieg: Russland profitiert von globaler Energiekrise
+2026-12-25,europe,energy,stressed,0.0424,walesonline.co.uk,Almost everyone in one part of Wales will get money to help with rising energy bills
+2026-12-25,europe,energy,stressed,0.0321,hna.de,Gaspreise 2027: Ökonomen erwarten 29 Prozent Anstieg
+2026-12-25,europe,equity_markets,calm,0.0147,finanzen.net,S&P 500-Papier Coherent-Aktie: So viel Gewinn hätte eine Investition in Coherent von vor 5 Jahren abgeworfen
+2026-12-25,europe,equity_markets,calm,0.0201,finanzen.net,S&P 500-Titel Expand Energy-Aktie: So viel Gewinn hätte eine Investition in Expand Energy von vor 3 Jahren abgeworfen
+2026-12-25,europe,equity_markets,calm,0.0217,ilsole24ore.com,"Borsa, Tokyo chiude in calo. Vendite sui titoli dei semiconduttori"
+2026-12-25,europe,equity_markets,stressed,0.0335,finanzen.net,S&P 500-Wert GE Aerospace (ex General Electric)-Aktie: So viel hätte eine Investition in GE Aerospace (ex General Electric) von vor 10 Jahren abgeworfen
+2026-12-25,europe,equity_markets,stressed,0.0331,finanzen.net,DAX 40-Papier Commerzbank-Aktie: So viel Verlust wäre bei einem Investment in Commerzbank von vor einem Jahr angefallen
+2026-12-25,europe,equity_markets,stressed,0.0217,ilsole24ore.com,"Borsa, Tokyo chiude in calo. Vendite sui titoli dei semiconduttori"
+2026-12-25,europe,geopolitics,calm,-0.1060,lbc.co.uk,Ukrainian soldiers welcome Christmas ceasefire but call it a brief respite - as both sides face accusations of violations
+2026-12-25,europe,geopolitics,calm,-0.0801,interris.it,"Urbi et Orbi, Leone XIV ricorda Ucraina, Gaza e Sudan: ""Vinca la forza del diritto"""
+2026-12-25,europe,geopolitics,calm,-0.0591,web.de,Schröders Friedensappell ohne ein Wort über Russland
+2026-12-25,europe,geopolitics,stressed,0.1541,ilgazzettino.it,"«I cacciatori sono al fronte in Ucraina, per questo in Russia aumentano gli attacchi degli orsi»"
+2026-12-25,europe,geopolitics,stressed,0.1451,schwaebische.de,Waffenruhe über Weihnachten? Über Hundert Angriffsversuche in der Ukraine
+2026-12-25,europe,geopolitics,stressed,0.1284,corsematin.com,La Finlande soupçonne un avion militaire russe d'avoir violé son espace aérien le soir de Noël
+2026-12-25,europe,growth_labor,calm,-0.0893,lavozdegalicia.es,El PIB por habitante en Barbanza supera por primera vez los 20.000 euros de media
+2026-12-25,europe,growth_labor,calm,-0.0264,larazon.es,El SEPE abona casi 33 millones de euros en prestaciones por desempleo en Soria hasta diciembre
+2026-12-25,europe,growth_labor,calm,-0.0223,web.de,Sagen Rocklänge und Absatzhöhe die Konjunktur voraus?
+2026-12-25,europe,growth_labor,stressed,0.0848,ibtimes.co.uk,"Trump Orders White-Collar Offshoring Probe as Kroger Plans 3,000 Corporate Job Cuts"
+2026-12-25,europe,growth_labor,stressed,-0.0076,rnz.de,Konjunkturprognosen: Rocklänge oder High Heels als Anzeichen der Wirtschaftslage? - Wirtschaft Regional
+2026-12-25,europe,growth_labor,stressed,-0.0223,web.de,Sagen Rocklänge und Absatzhöhe die Konjunktur voraus?
+2026-12-25,europe,monetary_policy,calm,-0.0148,ecb.co.uk,England and Wales Cricket Board (ECB) - The Official Website of the ECB
+2026-12-25,europe,monetary_policy,stressed,-0.0148,ecb.co.uk,England and Wales Cricket Board (ECB) - The Official Website of the ECB
+2026-12-25,europe,trade_tariffs,calm,-0.0839,parisguardian.com,China confirms six-month extension of US trade truce
+2026-12-25,europe,trade_tariffs,stressed,-0.0839,parisguardian.com,China confirms six-month extension of US trade truce
+2026-12-25,us,energy,calm,-0.0342,wtov9.com,"Diesel prices plunge below $5 for first time in months, but remain far above prewar levels"
+2026-12-25,us,energy,calm,-0.0086,marketplace.org,Christmas comes early for diesel prices
+2026-12-25,us,energy,calm,0.0035,mynewsla.com,Average Riverside County Gas Price Sets Christmas Record
+2026-12-25,us,energy,stressed,0.0035,mynewsla.com,Average Riverside County Gas Price Sets Christmas Record
+2026-12-25,us,energy,stressed,-0.0086,marketplace.org,Christmas comes early for diesel prices
+2026-12-25,us,energy,stressed,-0.0342,wtov9.com,"Diesel prices plunge below $5 for first time in months, but remain far above prewar levels"
+2026-12-25,us,equity_markets,calm,-0.0404,investors.com,Stock Market Winners Tend To Thrive In This Industry Group Screen
+2026-12-25,us,equity_markets,calm,-0.0085,aol.com,Did the Santa Rally Come Early? The S&P 500 Is Up 6.6% Since Dec. 15.
+2026-12-25,us,equity_markets,calm,-0.0060,fool.com,Does 'The Big Short's' Michael Burry Know Something Wall Street Doesn't? The Esteemed Investor Sees Only 'a Fairly Small Place' for Frontier Artificial Intelligence (AI) Models in 5 Years
+2026-12-25,us,equity_markets,stressed,0.0136,fool.com,Fidelity Survey Shows Americans Are Bullish on the Stock Market for 2027
+2026-12-25,us,equity_markets,stressed,0.0121,fool.com,"Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year."
+2026-12-25,us,equity_markets,stressed,-0.0060,fool.com,Does 'The Big Short's' Michael Burry Know Something Wall Street Doesn't? The Esteemed Investor Sees Only 'a Fairly Small Place' for Frontier Artificial Intelligence (AI) Models in 5 Years
+2026-12-25,us,geopolitics,calm,-0.0824,bignewsnetwork.com,"""Hopefully, it won't be broken"": Trump hails ongoing holiday ceasefire between Russia and Ukraine"
+2026-12-25,us,geopolitics,calm,-0.0487,heraldglobe.com,Ukraine reports ceasefire violations despite pause in Russian strikes
+2026-12-25,us,geopolitics,calm,-0.0335,980waav.com,Trump Speaks With Children and US Troops During Christmas Eve Calls
+2026-12-25,us,geopolitics,stressed,0.1442,dailymail.com,Finland says Russian cruise missile launched from aircraft likely object shot down over its airspace
+2026-12-25,us,geopolitics,stressed,0.1334,spokesman.com,"Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation"
+2026-12-25,us,geopolitics,stressed,0.1270,chroniclejournal.com,Carney condemns 'highly likely' cruise missile from Russia into Finnish airspace
+2026-12-25,us,growth_labor,calm,-0.0082,whbl.com,November Unemployment Numbers are Out – City of Sheboygan is Exceptional
+2026-12-25,us,growth_labor,calm,0.0774,eldiariony.com,"Nueva York alerta sobre una posible recesión: podría perder 190,000 empleos"
+2026-12-25,us,growth_labor,stressed,0.0774,eldiariony.com,"Nueva York alerta sobre una posible recesión: podría perder 190,000 empleos"
+2026-12-25,us,growth_labor,stressed,-0.0082,whbl.com,November Unemployment Numbers are Out – City of Sheboygan is Exceptional
+2026-12-25,us,inflation,calm,0.0189,beaufortcountynow.com,Inflation Ticks Down: Here's Where Prices Dropped And Where They Didn't
+2026-12-25,us,inflation,calm,0.0264,newyorktelegraph.com,"Tight liquidity, inflation concerns likely to moderate banking credit growth in second half of FY27: Report"
+2026-12-25,us,inflation,calm,0.0273,wsbt.com,"Democrats, Republicans battle for narrative, solutions about economy and cost of living"
+2026-12-25,us,inflation,stressed,0.0273,wsbt.com,"Democrats, Republicans battle for narrative, solutions about economy and cost of living"
+2026-12-25,us,inflation,stressed,0.0264,newyorktelegraph.com,"Tight liquidity, inflation concerns likely to moderate banking credit growth in second half of FY27: Report"
+2026-12-25,us,inflation,stressed,0.0189,beaufortcountynow.com,Inflation Ticks Down: Here's Where Prices Dropped And Where They Didn't
+2026-12-25,us,monetary_policy,calm,-0.0452,aol.com,Student loan borrowers face one-week deadline to claim rate cut
+2026-12-25,us,monetary_policy,calm,-0.0348,wgmd.com,DE Public Advocate Recommends Rejecting 96% of Delmarva Power's Proposed Electric Rate Increase; Delmarva Power Response
+2026-12-25,us,monetary_policy,calm,0.0149,fool.com,"Lazard's 2027 Outlook Sees Lower Expectations for AI Boom, Higher Interest Rates"
+2026-12-25,us,monetary_policy,stressed,0.0618,digg.com,"China's central bank gives big bond traders the side-eye, Bloomberg reports · Digg"
+2026-12-25,us,monetary_policy,stressed,0.0501,fool.com,Warren Buffett Compared Interest Rates to Gravity. Berkshire Hathaway Stock Still Rose in 2022 as the Fed Hiked 7 Times.
+2026-12-25,us,monetary_policy,stressed,0.0186,worldtribune.com,"'The Fed is a bigger problem than China': How independent is the U.S. central bank? – World Tribune: U.S. Politics and Culture, Geostrategy, China, North Korea, Corporate Watch, Media Watch"
+2026-12-25,us,trade_tariffs,calm,-0.0839,birminghamstar.com,China confirms six-month extension of US trade truce
+2026-12-25,us,trade_tariffs,calm,-0.0661,siliconangle.com,Trump says he will sign chip-focused Export Controls Modernization Act
+2026-12-25,us,trade_tariffs,calm,-0.0413,washingtonexaminer.com,Trump signs tariff on anthracite coal imports
+2026-12-25,us,trade_tariffs,stressed,0.0248,bignewsnetwork.com,China says U.S. should bear full responsibility for shocks and chaos if export control legislation is implemented
+2026-12-25,us,trade_tariffs,stressed,0.0213,iheart.com,Trump To Sign Sweeping Export Controls Bill Despite Concerns
+2026-12-25,us,trade_tariffs,stressed,-0.0267,newdelhitimes.com,US-China trade truce extended to July 2027
