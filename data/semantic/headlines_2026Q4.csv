@@ -7083,3 +7083,77 @@ date,region,topic,kind,tone,source,title
 2026-12-28,us,trade_tariffs,stressed,0.1272,aol.com,Rare earth stocks jump on China's threat of an export ban. History has a 2027 warning.
 2026-12-28,us,trade_tariffs,stressed,0.0883,eastbaytimes.com,What to know about how new US chip export curbs would impact the world
 2026-12-28,us,trade_tariffs,stressed,0.0764,wkbw.com,"2026 in politics: Maduro's capture, a tariff showdown, war with Iran, and more"
+2026-12-29,europe,energy,calm,-0.0582,braunschweiger-zeitung.de,"Strompreise in Wolfsburg sinken, Fernwärmepreise bleiben stabil"
+2026-12-29,europe,energy,calm,-0.0253,ideal.es,La factura de la luz bajará su parte fija en 2027 por el recorte de cargos y peajes
+2026-12-29,europe,energy,calm,-0.0083,gazzettadiparma.it,"Posta in tilt a Parma, in molti non ricevono neanche le bollette -Ecco come visualizzarle online"
+2026-12-29,europe,energy,stressed,0.0900,finanzen.net,Ölpreis: Anstieg wegen Tanker-Angriffen nahe der Straße von Hormus
+2026-12-29,europe,energy,stressed,0.0734,chroniclelive.co.uk,Energy price rises increase injury risk as people seek cheaper ways to heat homes
+2026-12-29,europe,energy,stressed,0.0546,hna.de,Fico trifft Putin im Kreml: Warnung vor Energiekrise
+2026-12-29,europe,equity_markets,calm,-0.1165,unternehmen-heute.de,Börse - Dax legt zu - Anleger erwarten Fed-Sitzungsprotokoll
+2026-12-29,europe,equity_markets,calm,-0.1045,finanzen.net,NASDAQ-Handel NASDAQ Composite gibt schlussendlich nach
+2026-12-29,europe,equity_markets,calm,-0.1035,manager-magazin.de,"Börse: Dax mit moderaten Gewinnen, Aktien von Infineon und Rheinmetall gefragt"
+2026-12-29,europe,equity_markets,stressed,0.0498,soldionline.it,"Ftse Mib quasi fermo: Tim ed Enel frenano, petroliferi in spinta"
+2026-12-29,europe,equity_markets,stressed,0.0446,finanznachrichten.de,DAX reitet die Santa-Claus-Rallye - Wall Street stockt
+2026-12-29,europe,equity_markets,stressed,0.0439,sassarinotizie.com,"Cuba non spaventa le Borse, Wall Street teme stretta sui chip alla Cina"
+2026-12-29,europe,geopolitics,calm,-0.1126,franceinfo.fr,L'Ukraine et la Russie annoncent un échange de 700 prisonniers fin décembre
+2026-12-29,europe,geopolitics,calm,-0.1036,kreiszeitung.de,Gefangenenaustausch: Ukraine und Russland lassen 1400 frei
+2026-12-29,europe,geopolitics,calm,-0.0987,dialessandria.it,"Via libera dal Cdm al decreto Ucraina, aiuti prorogati per un anno"
+2026-12-29,europe,geopolitics,stressed,0.1678,abc.es,Trump bombardea Cuba y amenaza con nuevos ataques
+2026-12-29,europe,geopolitics,stressed,0.1504,hackneygazette.co.uk,Russia and Ukraine will swap more POWs as Kyiv warns of major missile strike
+2026-12-29,europe,geopolitics,stressed,0.1427,padovanews.it,"Ucraina, nuovi attacchi della Russia: ancora morti e feriti a Zaporizhzhia e Kharkiv – Padovanews"
+2026-12-29,europe,growth_labor,calm,-0.1442,birminghammail.co.uk,"Youth hub joy for young, jobless and lonely in Shard End with £745,000 boost"
+2026-12-29,europe,growth_labor,calm,-0.0375,weser-kurier.de,Bremens Handwerk: Klimaschutz als Konjunkturprogramm für Dachdecker
+2026-12-29,europe,growth_labor,stressed,-0.0375,weser-kurier.de,Bremens Handwerk: Klimaschutz als Konjunkturprogramm für Dachdecker
+2026-12-29,europe,growth_labor,stressed,-0.1442,birminghammail.co.uk,"Youth hub joy for young, jobless and lonely in Shard End with £745,000 boost"
+2026-12-29,europe,inflation,calm,-0.0061,rnz.de,Verbraucherpreise: Bei diesen Lebensmitteln schwanken die Preise am stärksten - Wirtschaft Regional
+2026-12-29,europe,inflation,calm,0.0330,lastampa.it,L'ultima manovra del governo Meloni: i timori del Tesoro sull'inflazione
+2026-12-29,europe,inflation,stressed,0.0330,lastampa.it,L'ultima manovra del governo Meloni: i timori del Tesoro sull'inflazione
+2026-12-29,europe,inflation,stressed,-0.0061,rnz.de,Verbraucherpreise: Bei diesen Lebensmitteln schwanken die Preise am stärksten - Wirtschaft Regional
+2026-12-29,europe,monetary_policy,calm,0.0067,unternehmen-heute.de,Börse - Dax legt zu - Anleger erwarten Fed-Sitzungsprotokoll
+2026-12-29,europe,monetary_policy,calm,0.0133,notiziegeopolitiche.net,"Cuba, dalla fiala di Powell ai post di Trump: la fabbrica della guerra preventiva"
+2026-12-29,europe,monetary_policy,calm,0.0202,stokesentinel.co.uk,Fed-up patients and frazzled staff - Graeme spends 12 hours in Royal Stoke A&E
+2026-12-29,europe,monetary_policy,stressed,0.0421,cityam.com,The interest rate and mortgage pain that awaits in 2027
+2026-12-29,europe,monetary_policy,stressed,0.0202,stokesentinel.co.uk,Fed-up patients and frazzled staff - Graeme spends 12 hours in Royal Stoke A&E
+2026-12-29,europe,monetary_policy,stressed,0.0133,notiziegeopolitiche.net,"Cuba, dalla fiala di Powell ai post di Trump: la fabbrica della guerra preventiva"
+2026-12-29,europe,trade_tariffs,calm,0.0499,lefigaro.fr,"Face à la guerre commerciale de Donald Trump, comment la France résiste au choc"
+2026-12-29,europe,trade_tariffs,stressed,0.0499,lefigaro.fr,"Face à la guerre commerciale de Donald Trump, comment la France résiste au choc"
+2026-12-29,us,banking_stress,calm,0.0866,shockya.com,"Shockya Investigates: UBS and Credit Suisse, a Guilty Plea Over $4 Billion Hidden From the IRS, and a Swiss Court Reversal"
+2026-12-29,us,banking_stress,stressed,0.0866,shockya.com,"Shockya Investigates: UBS and Credit Suisse, a Guilty Plea Over $4 Billion Hidden From the IRS, and a Swiss Court Reversal"
+2026-12-29,us,energy,calm,-0.0312,chattooga1180.com,Georgia Gas Prices Continue To Fall As State Gas Tax Suspension Is Set To Expire Wednesday
+2026-12-29,us,energy,calm,-0.0061,wftv.com,Gas prices ease in Florida despite being above last year
+2026-12-29,us,energy,calm,0.0086,wpxi.com,"Even with gas prices falling, the average cost per gallon is 50 cents higher than last year"
+2026-12-29,us,energy,stressed,0.0330,diariolasamericas.com,"Tras ataque al régimen cubano, el precio del petróleo en EEUU cae a 79 dólares"
+2026-12-29,us,energy,stressed,0.0245,miragenews.com,Perth Motorists Urged to Fill Up Before Petrol Price Rise 29 December
+2026-12-29,us,energy,stressed,0.0125,noticiassin.com,El WTI sube a 79.97 dólares por el diálogo con Irán
+2026-12-29,us,equity_markets,calm,-0.1408,rttnews.com,Asian Shares Advance As Tech Stocks Rally
+2026-12-29,us,equity_markets,calm,-0.0433,noticiassin.com,"Wall Street abre mixta y el Dow Jones cede un 0,01 %"
+2026-12-29,us,equity_markets,calm,-0.0276,pr-inside.com,American Resources Corporation Regains Compliance with Nasdaq Listing ...
+2026-12-29,us,equity_markets,stressed,0.1489,fool.com,"Prediction: This Stock Market Bubble Will Burst in 2027, and 1 Popular Stock Could Crash With It"
+2026-12-29,us,equity_markets,stressed,0.1410,fool.com,3 Reasons Why You Should Not Buy the S&P 500 in 2027
+2026-12-29,us,equity_markets,stressed,0.1233,dailyadvance.com,Wall Street losing ground as declines in big tech and travel stocks weigh on market
+2026-12-29,us,geopolitics,calm,-0.1077,wgauradio.com,Russia-Ukraine plan prisoner swap before upcoming ceasefire
+2026-12-29,us,geopolitics,calm,-0.0927,abcnews.com,Trump touts US-brokered Russia-Ukraine prisoner swap ahead of 48-hour ceasefire
+2026-12-29,us,geopolitics,calm,-0.0461,newsroomamerica.com,Russia Strikes Kyiv After First Holiday Ceasefire Expires as Both Sides Trade Violation Claims
+2026-12-29,us,geopolitics,stressed,0.1921,lehighacrescitizen.com,"US launches airstrikes on Cuba, a major escalation after threatening the island | News, Sports, Jobs"
+2026-12-29,us,geopolitics,stressed,0.1688,euronews.com,Cuba defiant as Trump threatens to 'go all the way' with more US air strikes
+2026-12-29,us,geopolitics,stressed,0.1605,batonrougepost.com,What Do Russia and Iran Have to Fear From US Strikes On Havana
+2026-12-29,us,growth_labor,calm,0.0044,hayspost.com,KDOL resumes unemployment claim filing by phone
+2026-12-29,us,growth_labor,calm,0.0115,chattooga1180.com,Chattooga County Unemployment Rate Declines In November But Remains Higher Than Neighboring Counties
+2026-12-29,us,growth_labor,calm,0.0176,observer.com,How A.I. Could Change Hiring in the Next Recession
+2026-12-29,us,growth_labor,stressed,0.0506,wibw.com,Kansas unemployment services return in stages after cyberattack
+2026-12-29,us,growth_labor,stressed,0.0398,noticiassin.com,"Brasil baja el desempleo al 5,0 % y marca mínimo histórico"
+2026-12-29,us,growth_labor,stressed,0.0329,eljaya.com,Contralor advierte sobre el riesgo económico de Nueva York ante una recesión
+2026-12-29,us,inflation,calm,-0.0399,floridastatesman.com,"Inflation likely to ease gradually, return to RBI's 4% target may extend into FY29: Experts"
+2026-12-29,us,inflation,calm,-0.0237,rttnews.com,Singapore Producer Price Inflation Eases In November
+2026-12-29,us,inflation,calm,0.0186,cbsnews.com,"Key questions facing the Federal Reserve in 2027, from inflation to interest rates"
+2026-12-29,us,inflation,stressed,0.0397,yahoo.com,Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day
+2026-12-29,us,inflation,stressed,0.0186,cbsnews.com,"Key questions facing the Federal Reserve in 2027, from inflation to interest rates"
+2026-12-29,us,inflation,stressed,-0.0237,rttnews.com,Singapore Producer Price Inflation Eases In November
+2026-12-29,us,monetary_policy,calm,-0.0279,motorward.com,"Válvula De Retención Oscilante Powell, 3/8 Pulgadas, Modelo 200, De Lote Antiguo Pero Nueva Y Sin Usar POWELL 200 3/8 Pulgada"
+2026-12-29,us,monetary_policy,calm,-0.0279,thebatavian.com,"National Grid seeks rate increases for upstate customers, starting in April 2028"
+2026-12-29,us,monetary_policy,calm,-0.0201,williamsnews.com,APS customer rate hike for 2027 approved
+2026-12-29,us,monetary_policy,stressed,0.0735,abc30.com,Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US
+2026-12-29,us,monetary_policy,stressed,0.0725,euronews.com,Three ECB hikes later: Where in Europe do mortgages cost the most now?
+2026-12-29,us,monetary_policy,stressed,0.0270,theepochtimes.com,New Chair and Rate Hikes: The Federal Reserve in 2026
+2026-12-29,us,trade_tariffs,calm,0.0564,eurasiareview.com,Chinese Military University Seeks Nvidia Chips Despite US Export Curbs
+2026-12-29,us,trade_tariffs,stressed,0.0564,eurasiareview.com,Chinese Military University Seeks Nvidia Chips Despite US Export Curbs
