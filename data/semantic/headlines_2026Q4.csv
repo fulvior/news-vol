@@ -7157,3 +7157,81 @@ date,region,topic,kind,tone,source,title
 2026-12-29,us,monetary_policy,stressed,0.0270,theepochtimes.com,New Chair and Rate Hikes: The Federal Reserve in 2026
 2026-12-29,us,trade_tariffs,calm,0.0564,eurasiareview.com,Chinese Military University Seeks Nvidia Chips Despite US Export Curbs
 2026-12-29,us,trade_tariffs,stressed,0.0564,eurasiareview.com,Chinese Military University Seeks Nvidia Chips Despite US Export Curbs
+2026-12-30,europe,energy,calm,-0.0584,larazon.es,La factura de la luz cambia en enero: qué baja en los peajes y cargos y cómo calcularlo
+2026-12-30,europe,energy,calm,-0.0550,leparisien.fr,Prix des carburants dans l'Oise : voici les stations les moins chères ce mercredi 30 décembre
+2026-12-30,europe,energy,calm,-0.0069,gds.it,"Caro bollette, Arera: il costo della luce calerà del 7,6% nel primo trimestre 2027 per i vulnerabili"
+2026-12-30,europe,energy,stressed,0.0497,swr.de,Spritpreise könnten ab Januar deutlich steigen
+2026-12-30,europe,energy,stressed,0.0478,costanachrichten.com,Tankstellenverband erwartet höhere Spritpreise ab 1. Januar
+2026-12-30,europe,energy,stressed,0.0414,burytimes.co.uk,Homeowners should do this before energy price cap increase
+2026-12-30,europe,equity_markets,calm,-0.1482,finanznachrichten.de,US-Börsen lassen deutlich nach - Ölpreis sinkt stark
+2026-12-30,europe,equity_markets,calm,-0.1027,finanznachrichten.de,MÄRKTE USA/Börse etwas fester erwartet - Fed-Protokoll im Fokus
+2026-12-30,europe,equity_markets,calm,-0.0941,finanzen.net,XETRA-SCHLUSS/DAX geht mit achtem Tagesplus in Folge aus dem Jahr
+2026-12-30,europe,equity_markets,stressed,0.0796,finanznachrichten.de,Aktienmärkte: Das gefährliche 2007er-Déjà-vu im Bankensektor
+2026-12-30,europe,equity_markets,stressed,0.0724,lindependant.fr,"Le patron de ce géant du luxe qualifie ses clients fortunés de ""cinglés"" et de ""vaches à traire"" : l'action en bourse dégringole"
+2026-12-30,europe,equity_markets,stressed,0.0589,deutsche-wirtschafts-nachrichten.de,Wall Street fällt: Angriffe auf Kuba und Chipbeschränkungen
+2026-12-30,europe,geopolitics,calm,-0.1122,ansa.it,"Trump, 'ho parlato con Putin, ho la netta l'impressione che voglia la pace' - Nord America"
+2026-12-30,europe,geopolitics,calm,-0.1029,ksta.de,Russland und Ukraine: Jeweils 350 Kriegsgefangene ausgetauscht
+2026-12-30,europe,geopolitics,calm,-0.0804,latribunadetoledo.es,Israel niega un acuerdo para retirar sus tropas de Siria | Noticias La Tribuna de Toledo
+2026-12-30,europe,geopolitics,stressed,0.1597,ansa.it,Massiccio attacco russo prima della tregua di Capodanno. Zelensky: 'Senza elettricità 420 mila famiglie' - Notizie
+2026-12-30,europe,geopolitics,stressed,0.1594,express.co.uk,Trump could unleash new horror on Cuba as dire ground invasion warning issued
+2026-12-30,europe,geopolitics,stressed,0.1510,ansa.it,"Raid russi nella notte su Kiev, un morto e quattro feriti - Europa"
+2026-12-30,europe,growth_labor,calm,-0.0635,lastampa.it,"Piazza Affari vale il 51% del Pil, Unicredit l'azione più richiesta"
+2026-12-30,europe,growth_labor,calm,0.0053,libertaddigital.com,"Más de 5.000 euros por habitante separan a Lanzarote y El Hierro, las islas con mayor y menor PIB per cápita de Canarias"
+2026-12-30,europe,growth_labor,calm,0.0172,finanzen.net,dpa-AFX Überblick: KONJUNKTUR vom 30.12.2026 - 12.30 Uhr
+2026-12-30,europe,growth_labor,stressed,0.1284,europapress.es,"Sindicatos denuncian siete despidos de Sargadelos en Cervo y urgen a administraciones a actuar: ""No se puede permitir"""
+2026-12-30,europe,growth_labor,stressed,0.0895,expansion.com,CCOO y CIG denuncian siete despidos en la planta de Sargadelos en Cervo
+2026-12-30,europe,growth_labor,stressed,0.0715,20minutes.fr,Chômage : France Travail va désormais pouvoir suspendre les allocations en cas « d'indices sérieux d'infractions »
+2026-12-30,europe,inflation,calm,-0.0516,marca.com,"El precio de la gasolina da un respiro a los hogares y reduce la inflación al 3,5% en diciembre"
+2026-12-30,europe,inflation,calm,-0.0375,diariodeburgos.es,"La caída de los carburantes rebaja la inflación al 3,5% | Noticias Diario de Burgos"
+2026-12-30,europe,inflation,calm,-0.0373,boursorama.com,"Espagne : l'inflation recule à 3,5 % sur un an en décembre (institut de la statistique) - 30/12/2026 à 10:14"
+2026-12-30,europe,inflation,stressed,0.0118,eldiariomontanes.es,"La inflación se modera al 3,5% en diciembre, pero firma su cierre de año más alto desde 2022"
+2026-12-30,europe,inflation,stressed,0.0117,onvista.de,"Wirtschaft warnt vor höherer Inflation durch Euro-Schwäche - ""Trifft Kaufkraft"""
+2026-12-30,europe,inflation,stressed,-0.0111,menorca.info,"La inflación se modera al 3,5 % en diciembre por los carburantes"
+2026-12-30,europe,monetary_policy,calm,-0.0310,ilgiorno.it,Quasi tutti i membri della Fed ritengono necessari ulteriori rialzi dei tassi
+2026-12-30,europe,monetary_policy,calm,-0.0012,finanznachrichten.de,"Indische Rupie gibt weiter nach, während der US-Dollar im Vorfeld des Fed-Protokolls seinen Anstieg ausweitet"
+2026-12-30,europe,monetary_policy,calm,0.0081,finanznachrichten.de,"Euro gerät gegenüber dem Kanadischen Dollar unter Druck, da die EZB-Straffung ihren Höhepunkt erreicht und die französischen Haushaltsrisiken zunehmen"
+2026-12-30,europe,monetary_policy,stressed,0.0681,ibtimes.co.uk,Paul Krugman Says Markets See Trump as an 'Impotent Clown' Over His Federal Reserve Attacks
+2026-12-30,europe,monetary_policy,stressed,0.0522,finanzen.net,NASDAQ-Wert Anthropic-Aktie im Fokus: Claude Mythos treibt laut EZB Cyberangriffe auf Banken
+2026-12-30,europe,monetary_policy,stressed,0.0376,finanznachrichten.de,MÄRKTE USA/Börse etwas fester erwartet - Fed-Protokoll im Fokus
+2026-12-30,us,banking_stress,calm,0.1389,investmentwatchblog.com,10 warning signs the U.S. economy could be heading for a nasty 2027 credit crisis
+2026-12-30,us,banking_stress,stressed,0.1389,investmentwatchblog.com,10 warning signs the U.S. economy could be heading for a nasty 2027 credit crisis
+2026-12-30,us,energy,calm,-0.0195,leadertelegram.com,BC-Crude Oil Futures
+2026-12-30,us,energy,calm,0.0126,gdnonline.com,International Business: Plentiful crude oil but expensive fuels
+2026-12-30,us,energy,calm,0.0171,wdtimes.com,"Uganda to begin pumping crude oil exports in January, president says"
+2026-12-30,us,energy,stressed,0.0355,wfdd.org,2026 was a roller-coaster year for fuel prices. What's next for 2027?
+2026-12-30,us,energy,stressed,0.0341,rttnews.com,U.S. Crude Oil Inventories Unexpectedly Jump By 5.0 Million Barrels
+2026-12-30,us,energy,stressed,0.0171,wdtimes.com,"Uganda to begin pumping crude oil exports in January, president says"
+2026-12-30,us,equity_markets,calm,-0.0666,fool.com,"Stock Market Today, Dec. 29: IonQ Jumps on S&P MidCap 400 Inclusion"
+2026-12-30,us,equity_markets,calm,-0.0557,mvariety.com,Wall Street futures subdued as AI jitters persist; Fed minutes on tap
+2026-12-30,us,equity_markets,calm,-0.0435,tribdem.com,Financial Markets Wall Street
+2026-12-30,us,equity_markets,stressed,0.1308,newyorkstatesman.com,Selloff in AI sector leads U.S. stocks lower Wednesday
+2026-12-30,us,equity_markets,stressed,0.1070,idahopress.com,US stocks slide for third straight day as Wall Street rounds out final days of trading in 2026
+2026-12-30,us,equity_markets,stressed,0.0872,aol.com,Jim Cramer Sees Weeks of 'Purgatory' for Stocks After Death Cross Hits S&P 500 and Dow
+2026-12-30,us,geopolitics,calm,-0.1336,whbl.com,Iraq's Kataib Hezbollah reaffirms commitment to weapons agreement with government amid tensions
+2026-12-30,us,geopolitics,calm,-0.1281,sitkasentinel.com,US envoy says there's no date yet for next Syria-Israel talks as he pushes for constructive dialogue
+2026-12-30,us,geopolitics,calm,-0.1273,wpde.com,"Trump speaks with Putin, says Russia-Ukraine prisoner swap on track before New Year"
+2026-12-30,us,geopolitics,stressed,0.1827,aljazeera.com,"Russian attacks on Ukraine kill at least one, trap miners underground"
+2026-12-30,us,geopolitics,stressed,0.1813,dailykos.com,"Ukraine Invasion Day 1,770: another massive missile attack coming before ceasefire"
+2026-12-30,us,geopolitics,stressed,0.1502,floridastatesman.com,Russia blames technical fault for missile crossing into Finland
+2026-12-30,us,growth_labor,calm,-0.0156,kmbc.com,Kansas unemployment claims now accepted by phone
+2026-12-30,us,growth_labor,calm,0.0127,whtc.com,Seasonal Jobless Trends Shown in Latest Unemployment Numbers
+2026-12-30,us,growth_labor,stressed,0.0127,whtc.com,Seasonal Jobless Trends Shown in Latest Unemployment Numbers
+2026-12-30,us,growth_labor,stressed,-0.0156,kmbc.com,Kansas unemployment claims now accepted by phone
+2026-12-30,us,inflation,calm,-0.0778,rttnews.com,Portugal Inflation Eases To 3.0%
+2026-12-30,us,inflation,calm,-0.0558,rttnews.com,Slovenia Inflation Eases To 9-month Low
+2026-12-30,us,inflation,calm,-0.0098,cbs4local.com,Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation
+2026-12-30,us,inflation,stressed,0.0686,aol.com,"This House Cost $7,990 in 1949, and Veterans Could Buy It With No Money Down. Inflation Would Make That About $112,000 Today. The Average Home in Levittown, New York, Is Worth $733,000"
+2026-12-30,us,inflation,stressed,0.0381,seekingalpha.com,FOMC minutes show 'almost all' —but not all — officials see inflation risks tilted to upside
+2026-12-30,us,inflation,stressed,0.0059,noticel.com,Inflación alcanza el 4.2% en Puerto Rico impulsada por el alza en combustibles
+2026-12-30,us,monetary_policy,calm,-0.0358,news-expressky.com,Kentucky PSC grants Columbia Gas of Kentucky lower-than-requested rate increase
+2026-12-30,us,monetary_policy,calm,-0.0169,observertoday.com,National Grid seeking rate hike for 2028
+2026-12-30,us,monetary_policy,calm,0.0026,cbs4local.com,Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation
+2026-12-30,us,monetary_policy,stressed,0.0549,247wallst.com,S&P 500 Closes Down 0.9% as Fed Minutes Signal More Rate Hikes
+2026-12-30,us,monetary_policy,stressed,0.0543,fool.com,Wednesday's Fed Minutes Could Set the Tone for the Stock Market Heading Into 2027
+2026-12-30,us,monetary_policy,stressed,0.0518,rttnews.com,U.S. Stocks Moving Mostly Lower Ahead Of Fed Minutes
+2026-12-30,us,trade_tariffs,calm,-0.0162,autospies.com,"Two Days Before Trump's 50% Canada Auto Tariff Deadline, Canadian Automaker Groups Say a Deal Is Getting Closer"
+2026-12-30,us,trade_tariffs,calm,-0.0056,nbcmontana.com,MSU study: Montana manufacturing stays strong as tariffs slow 2025 growth
+2026-12-30,us,trade_tariffs,calm,0.0063,wqcs.org,"Over 1,000 small businesses ask new Democrat-led Congress for tariff relief"
+2026-12-30,us,trade_tariffs,stressed,0.0876,zerohedge.com,U.S. Automakers Fear Fallout From Trump's Proposed 50% Tariffs On Canada
+2026-12-30,us,trade_tariffs,stressed,0.0469,standardspeaker.com,Editorial: It's time for lawmakers to reclaim their power over tariffs
+2026-12-30,us,trade_tariffs,stressed,0.0063,wqcs.org,"Over 1,000 small businesses ask new Democrat-led Congress for tariff relief"
