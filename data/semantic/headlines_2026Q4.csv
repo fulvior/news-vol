@@ -7235,3 +7235,87 @@ date,region,topic,kind,tone,source,title
 2026-12-30,us,trade_tariffs,stressed,0.0876,zerohedge.com,U.S. Automakers Fear Fallout From Trump's Proposed 50% Tariffs On Canada
 2026-12-30,us,trade_tariffs,stressed,0.0469,standardspeaker.com,Editorial: It's time for lawmakers to reclaim their power over tariffs
 2026-12-30,us,trade_tariffs,stressed,0.0063,wqcs.org,"Over 1,000 small businesses ask new Democrat-led Congress for tariff relief"
+2026-12-31,europe,energy,calm,-0.0143,birminghammail.co.uk,4 million households told to complete energy bill task this week - but 3 groups spared
+2026-12-31,europe,energy,calm,-0.0107,lejsl.com,"Vie quotidienne. Prix de l'énergie, retraites, timbres et colis... Tout ce qui change dès le 1er janvier"
+2026-12-31,europe,energy,calm,-0.0061,rtl.de,"Spritpreise: Tankrabatt weg, Spritpreisdeckel neu – was Autofahrer jetzt wissen müssen"
+2026-12-31,europe,energy,stressed,0.0355,hna.de,Spritpreise ab Neujahr: So viel teurer wird Tanken 2027
+2026-12-31,europe,energy,stressed,0.0327,franceinfo.fr,"REPORTAGE. Avec la hausse des prix du gaz, une usine de pompes à chaleur à Chalon-sur-Saône compte multiplier par dix sa production"
+2026-12-31,europe,energy,stressed,0.0166,soester-anzeiger.de,Tankrabatt endet: Spritpreise steigen – das sagen Autofahrer
+2026-12-31,europe,equity_markets,calm,-0.1028,finanzen.net,Zurückhaltung in Paris: CAC 40 legt am Mittag den Rückwärtsgang ein
+2026-12-31,europe,equity_markets,calm,-0.0649,finanzen.net,Börse Europa in Rot: So entwickelt sich der Euro STOXX 50 aktuell
+2026-12-31,europe,equity_markets,calm,-0.0645,ansa.it,"Borsa: l'Asia tiene dopo i verbali Fed, bene i listini cinesi - Ultima ora"
+2026-12-31,europe,equity_markets,stressed,0.1233,parisguardian.com,US stocks fall on final trading day of 2026 as oil prices surge amid Iran tensions
+2026-12-31,europe,equity_markets,stressed,0.1047,easybourse.com,"Une année 2026 mitigée pour le CAC 40, des risques pour 2027"
+2026-12-31,europe,equity_markets,stressed,0.0760,aol.co.uk,Soft-power dressing and the jacket that tanked the stock market: 2026 in best looks
+2026-12-31,europe,geopolitics,calm,-0.0872,news.de,Kim Jong Un und Wladimir Putin: Neujahrsversprechen des Nordkorea-Machthabers lässt den Kreml-Chef jubeln
+2026-12-31,europe,geopolitics,calm,-0.0869,news.de,Donald Trump und Wladimir Putin: US-Präsident hält Kreml-Chef nach Telefonat für kriegsmüde
+2026-12-31,europe,geopolitics,calm,-0.0821,richmondandtwickenhamtimes.co.uk,Russia and Ukraine begin ceasefire as prisoner exchanges continue
+2026-12-31,europe,geopolitics,stressed,0.1853,elmundo.es,Entre las chabolas de Cuba rozadas por el ataque: preocupa más el hambre que los misiles estadounidenses
+2026-12-31,europe,geopolitics,stressed,0.1537,az-online.de,"„Menschlicher Schutzschild"": Russlands Geheimdienst attackiert Deutschland"
+2026-12-31,europe,geopolitics,stressed,0.1296,lagazzettadelmezzogiorno.it,"Kiev, 3 morti e 11 feriti in violazioni della tregua da parte dei russi"
+2026-12-31,europe,growth_labor,calm,-0.0272,oz-online.de,Konjunktur: Stimmung in Chinas Industrie bessert sich leicht
+2026-12-31,europe,growth_labor,calm,-0.0223,notretemps.com,Allocations chômage: entrée en vigueur de la loi anti-fraude
+2026-12-31,europe,growth_labor,calm,-0.0161,franceinfo.fr,La loi anti-fraude concernant les allocations chômage entre en vigueur
+2026-12-31,europe,growth_labor,stressed,-0.0067,parisguardian.com,"US initial jobless claims rise by 6,000 to 188,000 in week ended December 26"
+2026-12-31,europe,growth_labor,stressed,-0.0161,franceinfo.fr,La loi anti-fraude concernant les allocations chômage entre en vigueur
+2026-12-31,europe,growth_labor,stressed,-0.0223,notretemps.com,Allocations chômage: entrée en vigueur de la loi anti-fraude
+2026-12-31,europe,inflation,calm,-0.0010,online-news.it,"Federal Reserve, nuovi aumenti dei tassi all'orizzonte: inflazione ancora alta negli Stati Uniti"
+2026-12-31,europe,inflation,calm,0.0011,abruzzoweb.it,"CAPODANNO: 6,9 MLN ITALIANI IN VIAGGIO, CENONE, SPESA MEDIA 93 EURO, INFLAZIONE MORDE"
+2026-12-31,europe,inflation,calm,0.0146,londonmercury.com,"Fed officials see further rate hikes, warn larger increases possible if inflation persists"
+2026-12-31,europe,inflation,stressed,0.0272,franceinfo.fr,"REPORTAGE. Avec la hausse des prix du gaz, une usine de pompes à chaleur à Chalon-sur-Saône compte multiplier par dix sa production"
+2026-12-31,europe,inflation,stressed,0.0146,londonmercury.com,"Fed officials see further rate hikes, warn larger increases possible if inflation persists"
+2026-12-31,europe,inflation,stressed,0.0011,abruzzoweb.it,"CAPODANNO: 6,9 MLN ITALIANI IN VIAGGIO, CENONE, SPESA MEDIA 93 EURO, INFLAZIONE MORDE"
+2026-12-31,europe,monetary_policy,calm,-0.0148,ecb.co.uk,England and Wales Cricket Board (ECB) - The Official Website of the ECB
+2026-12-31,europe,monetary_policy,calm,0.0052,finanznachrichten.de,"Gold hält Intraday-Erholungsgewinne über 3.550 USD, da Fed-Wetten und ein bullish gehandelter USD das Aufwärtspotenzial begrenzen"
+2026-12-31,europe,monetary_policy,calm,0.0116,finanzen.net,Krypto-Beschlagnahmung: USA gehen gegen Irans Zentralbank vor
+2026-12-31,europe,monetary_policy,stressed,0.0591,aol.co.uk,"AI, rate hikes and France's presidential race: The big themes shaping markets in 2027"
+2026-12-31,europe,monetary_policy,stressed,0.0323,londonmercury.com,"Fed officials see further rate hikes, warn larger increases possible if inflation persists"
+2026-12-31,europe,monetary_policy,stressed,0.0122,online-news.it,"Federal Reserve, nuovi aumenti dei tassi all'orizzonte: inflazione ancora alta negli Stati Uniti"
+2026-12-31,europe,trade_tariffs,calm,-0.0683,thecattlesite.com,China extends tariff relief for Canadian farm goods
+2026-12-31,europe,trade_tariffs,calm,-0.0164,spiegel.de,Zölle: US-Präsident Donald Trump treibt die Kupferpreise nach oben
+2026-12-31,europe,trade_tariffs,calm,-0.0018,harwichandmanningtreestandard.co.uk,Mining shares rally as Trump's copper tariffs send prices rising | Harwich and Manningtree Standard
+2026-12-31,europe,trade_tariffs,stressed,0.0147,handelsblatt.com,Zölle: Trump verhängt Zölle auf Kupfer – Preise schnellen hoch
+2026-12-31,europe,trade_tariffs,stressed,0.0145,elpais.com,"El Gobierno de Kast por los aranceles de Trump al cobre: ""No contribuye al desarrollo del comercio internacional"""
+2026-12-31,europe,trade_tariffs,stressed,-0.0008,guardian-series.co.uk,Mining shares rally as Trump's copper tariffs send prices rising | East London and West Essex Guardian Series
+2026-12-31,us,energy,calm,-0.0175,progressive.org,"To Lower Energy Costs, Support Offshore Wind"
+2026-12-31,us,energy,calm,-0.0093,fee.org,The War on Low Gas Prices
+2026-12-31,us,energy,calm,-0.0072,rttnews.com,U.S. Stocks May See Further Downside Amid Soaring Crude Oil Prices
+2026-12-31,us,energy,stressed,0.0871,euronews.com,Ölpreis steigt um mehr als vier Prozent nach Bericht über mögliche US-Angriffe auf Iran
+2026-12-31,us,energy,stressed,0.0689,wcax.com,Gas prices for 2026 the second most expensive on record
+2026-12-31,us,energy,stressed,0.0640,peakoil.com,"Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years"
+2026-12-31,us,equity_markets,calm,-0.0462,investors.com,"Copper Futures, Mining Stocks Surge On New Trump Tariff"
+2026-12-31,us,equity_markets,calm,-0.0217,bignewsnetwork.com,"SEBI tightens governance rules for AIFs, stock exchanges; raises investor approval threshold to 75%"
+2026-12-31,us,equity_markets,calm,-0.0144,fox23.com,Black Wall Street on path to becoming Oklahoma's first national monument
+2026-12-31,us,equity_markets,stressed,0.1308,texasguardian.com,Selloff in AI sector leads U.S. stocks lower Wednesday
+2026-12-31,us,equity_markets,stressed,0.1252,fool.com,The Biggest Stock Market Losers of 2026 Could Be 2027's Winners. Here Are 3 to Watch.
+2026-12-31,us,equity_markets,stressed,0.1233,oklahomacitysun.com,US stocks fall on final trading day of 2026 as oil prices surge amid Iran tensions
+2026-12-31,us,geopolitics,calm,-0.1598,stripes.com,"Russia plans peace talks, exchanges prisoners with Ukraine"
+2026-12-31,us,geopolitics,calm,-0.1350,wn.com,Iran-backed Kataib Hizbollah reaffirms Iraq arms pact in sign of easing tensions
+2026-12-31,us,geopolitics,calm,-0.0922,austinglobe.com,New round of trilateral Ukraine peace talks to be held in Abu Dhabi in January: Kremlin aide
+2026-12-31,us,geopolitics,stressed,0.1804,econotimes.com,Kremlin-Linked Technology Emerges as Security Threat in Russia's Shadow War
+2026-12-31,us,geopolitics,stressed,0.1792,ksevradio.com,Iran says new US attack would threaten the whole region
+2026-12-31,us,geopolitics,stressed,0.1406,iheart.com,Trump Weighs New Military Strikes Against Iran; Israel On High Alert | News Radio 1200 WOAI
+2026-12-31,us,growth_labor,calm,-0.1038,tucsonpost.com,"India's FY22 GDP growth revised to 11.9% under new GDP back series, fastest in over seven decades"
+2026-12-31,us,growth_labor,calm,-0.0928,miragenews.com,Higher Education Linked to Regional Economic Growth
+2026-12-31,us,growth_labor,calm,-0.0665,reflector.com,Pitt County unemployment numbers rose slightly in November
+2026-12-31,us,growth_labor,stressed,0.1502,wlj.net,"Beyond Meat ousts CEO, announces layoffs"
+2026-12-31,us,growth_labor,stressed,0.0704,clickondetroit.com,Michigan workers wait months for unemployment benefits as UIA faces growing backlog
+2026-12-31,us,growth_labor,stressed,0.0666,wkzo.com,US weekly jobless claims edge up from cyber-attack induced lows
+2026-12-31,us,inflation,calm,-0.0150,abcnews.com,"Trump hits copper with 15% tariff, potentially adding to inflationary pressure"
+2026-12-31,us,inflation,calm,-0.0098,wtov9.com,Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation
+2026-12-31,us,inflation,calm,0.0037,clickondetroit.com,"Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech"
+2026-12-31,us,inflation,stressed,0.0498,wattsupwiththat.com,Fake Climate Deaths vs Real Cost of Living Savings - Watts Up With That?
+2026-12-31,us,inflation,stressed,0.0276,fox23maine.com,"Data center buildout fuels Fed's inflation worries, minutes show"
+2026-12-31,us,inflation,stressed,0.0146,batonrougepost.com,"Fed officials see further rate hikes, warn larger increases possible if inflation persists"
+2026-12-31,us,monetary_policy,calm,-0.0312,econotimes.com,Ireland's Central Bank Has Built Expertise to Assess Stablecoins
+2026-12-31,us,monetary_policy,calm,-0.0229,bignewsnetwork.com,"From groceries to cars, how GST rate cuts shaped household spending in 2026"
+2026-12-31,us,monetary_policy,calm,-0.0226,wgal.com,Deadline looms for student loan borrowers to reduce their interest rate
+2026-12-31,us,monetary_policy,stressed,0.0888,fool.com,"The Fed Hiked Rates Again, and History Says Stocks Often Wobble. Here's What the Smartest Investors Are Doing Right Now."
+2026-12-31,us,monetary_policy,stressed,0.0663,fool.com,"Crypto Market Today, Dec. 30: Bitcoin Holds Above $48,000 as the Fed Signals More Pain Ahead"
+2026-12-31,us,monetary_policy,stressed,0.0534,wgal.com,"Average US 30-year mortgage rate rises to 7.25%, the highest in six weeks"
+2026-12-31,us,trade_tariffs,calm,-0.0283,933thedrive.com,Trump imposes 15% tariff on refined copper imports from January 1
+2026-12-31,us,trade_tariffs,calm,-0.0257,oklahomacitysun.com,"Trump imposes 15% tariff on refined copper imports from January 1, plans 30% hike in 2028"
+2026-12-31,us,trade_tariffs,calm,-0.0080,lethbridgeherald.com,Trump imposes new 15 per cent tariff on refined copper imports starting Jan. 1
+2026-12-31,us,trade_tariffs,stressed,0.0719,newsweek.com,How Trump's Canada Auto Tariffs Could Backfire on US as Deadline Looms
+2026-12-31,us,trade_tariffs,stressed,0.0481,iheart.com,President Trump's Copper Tariffs Rattle Markets On 2026's Final Trading Day
+2026-12-31,us,trade_tariffs,stressed,0.0452,timescall.com,It's time for lawmakers to reclaim their power over tariffs (Editorial)
