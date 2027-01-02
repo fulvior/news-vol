@@ -1,0 +1,17 @@
+date,region,topic,headlines,total,tone,tone_sd
+2027-01-01,europe,banking_stress,0,2872,,
+2027-01-01,europe,energy,17,2872,0.01673,0.03043
+2027-01-01,europe,equity_markets,8,2872,0.01218,0.04912
+2027-01-01,europe,geopolitics,87,2872,0.05244,0.05324
+2027-01-01,europe,growth_labor,3,2872,-0.05864,0.02383
+2027-01-01,europe,inflation,1,2872,0.00250,0.00000
+2027-01-01,europe,monetary_policy,1,2872,-0.00792,0.00000
+2027-01-01,europe,trade_tariffs,10,2872,-0.03522,0.02303
+2027-01-01,us,banking_stress,0,2836,,
+2027-01-01,us,energy,12,2836,0.02603,0.03891
+2027-01-01,us,equity_markets,16,2836,0.04528,0.04143
+2027-01-01,us,geopolitics,36,2836,0.06808,0.05394
+2027-01-01,us,growth_labor,5,2836,0.00235,0.06209
+2027-01-01,us,inflation,1,2836,0.00155,0.00000
+2027-01-01,us,monetary_policy,6,2836,0.00179,0.04276
+2027-01-01,us,trade_tariffs,23,2836,-0.00413,0.04868

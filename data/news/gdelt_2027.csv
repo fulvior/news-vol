@@ -1,0 +1,17 @@
+date,region,theme,articles,total,tone
+2027-01-01,europe,armed_conflict,1021,7339,-2.3333
+2027-01-01,europe,central_banks,33,7339,-0.9982
+2027-01-01,europe,inflation,137,7339,-0.8408
+2027-01-01,europe,interest_rates,36,7339,0.5300
+2027-01-01,europe,oil_prices,18,7339,-1.7433
+2027-01-01,europe,policy_uncertainty,2266,7339,-1.5589
+2027-01-01,europe,stock_market,171,7339,-0.3540
+2027-01-01,europe,trade_disputes,9,7339,-2.8144
+2027-01-01,us,armed_conflict,998,8596,-2.9238
+2027-01-01,us,central_banks,77,8596,-0.5705
+2027-01-01,us,inflation,135,8596,-0.6836
+2027-01-01,us,interest_rates,83,8596,-0.7609
+2027-01-01,us,oil_prices,115,8596,-3.0129
+2027-01-01,us,policy_uncertainty,2709,8596,-1.7744
+2027-01-01,us,stock_market,377,8596,-0.3260
+2027-01-01,us,trade_disputes,48,8596,-2.2332

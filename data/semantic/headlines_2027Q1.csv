@@ -1,0 +1,73 @@
+date,region,topic,kind,tone,source,title
+2027-01-01,europe,energy,calm,-0.0449,leparisien.fr,Prix des carburants dans le Val-d'Oise : où trouver les stations les moins chères ce vendredi 1 janvier ?
+2027-01-01,europe,energy,calm,-0.0375,leparisien.fr,Prix des carburants en Seine-Saint-Denis : voici les stations les moins chères ce vendredi 1 janvier
+2027-01-01,europe,energy,calm,-0.0144,wz-net.de,Spritpreise springen um Mitternacht – Tankrabatt und 12-Uhr-Regel fallen ab sofort weg
+2027-01-01,europe,energy,stressed,0.0713,wa.de,Trump prüft Iran-Schlag: Mögliche Angriffe treiben den Ölpreis
+2027-01-01,europe,energy,stressed,0.0532,op-online.de,Spritpreise steigen nach Mitternacht deutlich an
+2027-01-01,europe,energy,stressed,0.0491,stuttgarter-zeitung.de,Tanken wird teurer: Spritpreise springen nach Mitternacht direkt nach oben
+2027-01-01,europe,equity_markets,calm,-0.0848,finanznachrichten.de,DZ Bank erwartet DAX-Anstieg auf 28.500 Punkte bis Ende 2027
+2027-01-01,europe,equity_markets,calm,-0.0181,boerse-online.de,BÖRSE ONLINE: Börsennachrichten & Aktienanalysen
+2027-01-01,europe,equity_markets,calm,-0.0154,finanzen.net,Billionen an Börsenwert an der NASDAQ verpufft: Kann die NVIDIA-Aktie 2027 zum Comeback ansetzen?
+2027-01-01,europe,equity_markets,stressed,0.0725,finanznachrichten.de,Wall Street 2027: Diese grauen Schwäne bedrohen die Aktienmärkte
+2027-01-01,europe,equity_markets,stressed,0.0725,vozpopuli.com,"El Ibex sobrevive a Ormuz, la crisis de deuda y las dudas de la IA en otro año de ganancias"
+2027-01-01,europe,equity_markets,stressed,0.0429,finanznachrichten.de,Die Tops und Flops im Nasdaq 100 im Jahr 2026
+2027-01-01,europe,geopolitics,calm,-0.0831,internazionale.it,Zelenskiy tells Ukrainians to take pride in wartime accomplishments
+2027-01-01,europe,geopolitics,calm,-0.0790,ansa.it,"Il Papa, 'tante guerre dimenticate, superare i conflitti con il dialogo' - Notizie"
+2027-01-01,europe,geopolitics,calm,-0.0773,freiepresse.de,Russlands Nachbar Litauen hat EU-Ratsvorsitz übernommen
+2027-01-01,europe,geopolitics,stressed,0.1619,lbc.co.uk,Israeli strikes kill at least 18 in Gaza in highest daily toll under Eisenkot
+2027-01-01,europe,geopolitics,stressed,0.1504,swindonadvertiser.co.uk,At least 18 killed in Israeli strikes on Gaza
+2027-01-01,europe,geopolitics,stressed,0.1410,gn-online.de,Bericht: Viele Tote bei neuen Angriffen Israels in Gaza
+2027-01-01,europe,growth_labor,calm,-0.0917,lalsace.fr,"Sélestat et environs. Le taux de chômage sur le secteur a atteint 5,4 % au deuxième trimestre 2026"
+2027-01-01,europe,growth_labor,calm,-0.0476,ilmattino.it,Elon Musk è l'uomo più ricco del mondo per il secondo anno di seguito: il patrimonio supera il Pil dell'Argentina
+2027-01-01,europe,growth_labor,calm,-0.0366,abc.es,Agricultura garantiza el futuro del Centro del Urogallo y niega despidos en la Fundación Patrimonio Natural
+2027-01-01,europe,growth_labor,stressed,-0.0366,abc.es,Agricultura garantiza el futuro del Centro del Urogallo y niega despidos en la Fundación Patrimonio Natural
+2027-01-01,europe,growth_labor,stressed,-0.0476,ilmattino.it,Elon Musk è l'uomo più ricco del mondo per il secondo anno di seguito: il patrimonio supera il Pil dell'Argentina
+2027-01-01,europe,growth_labor,stressed,-0.0917,lalsace.fr,"Sélestat et environs. Le taux de chômage sur le secteur a atteint 5,4 % au deuxième trimestre 2026"
+2027-01-01,europe,inflation,calm,0.0025,kidderminstershuttle.co.uk,Andy Burnham: Cost of living support a 'key focus' for 2027
+2027-01-01,europe,inflation,stressed,0.0025,kidderminstershuttle.co.uk,Andy Burnham: Cost of living support a 'key focus' for 2027
+2027-01-01,europe,monetary_policy,calm,-0.0079,leicestermercury.co.uk,Nationwide savings account with 6.5% interest rate – best 2027 rates compared
+2027-01-01,europe,monetary_policy,stressed,-0.0079,leicestermercury.co.uk,Nationwide savings account with 6.5% interest rate – best 2027 rates compared
+2027-01-01,europe,trade_tariffs,calm,-0.0704,web.de,EU und Indonesien bauen Zölle ab
+2027-01-01,europe,trade_tariffs,calm,-0.0617,wa.de,Trump hebt Zölle auf kanadische Autos und Teile auf 35 Prozent an
+2027-01-01,europe,trade_tariffs,calm,-0.0457,lastampa.it,Trump alza al 35% i dazi su auto e componenti importati dal Canada
+2027-01-01,europe,trade_tariffs,stressed,0.0058,spotandweb.it,"Trump alza al 35% i dazi sulle auto dal Canada. Carney: ""Misure ingiustificate e contro gli accordi"""
+2027-01-01,europe,trade_tariffs,stressed,-0.0049,zazoom.it,"Dazi Usa sulle auto canadesi al 35%, le nuove regole e la risposta di Mark Carney"
+2027-01-01,europe,trade_tariffs,stressed,-0.0162,ansa.it,"Carney, 'ingiustificati i dazi Usa al 35% su auto e componenti dal Canada' - Notizie"
+2027-01-01,us,energy,calm,-0.0297,euronews.com,"Ue ferma le importazioni di GNL russo: svolta storica con Mosca, ma le bollette restano alte"
+2027-01-01,us,energy,calm,-0.0286,gdnonline.com,UAE Business: UAE announces lower fuel prices for January
+2027-01-01,us,energy,calm,-0.0101,heraldglobe.com,"Indian markets open 2027 on weak note, US-Iran tensions push crude above USD 90, drag Sensex, Nifty lower"
+2027-01-01,us,energy,stressed,0.1025,iheart.com,Oil Prices Surge Amid Rising Tensions With Iran | NewsRadio 1370 AM & 92.9 FM WSPD
+2027-01-01,us,energy,stressed,0.0790,aol.com,Energy bills rise for millions as higher prices kick in
+2027-01-01,us,energy,stressed,0.0646,aol.com,Energy costs soar today. Calculate how much more you will pay
+2027-01-01,us,equity_markets,calm,-0.0489,247wallst.com,AMD's 2027 Bull Case Starts at $466—With Wall Street's Top Target Sitting Much Higher
+2027-01-01,us,equity_markets,calm,0.0009,aol.com,Is the stock market open New Year's Day 2027? See NYSE trading hours
+2027-01-01,us,equity_markets,calm,0.0039,247wallst.com,The Stock Market Could Average 8% a Year and You Could Still Run Out of Money in Retirement. Here's the Math
+2027-01-01,us,equity_markets,stressed,0.1299,ksl.com,Wall Street just had its worst year since 2022. But there were plenty of market winners in 2026
+2027-01-01,us,equity_markets,stressed,0.0915,rttnews.com,Canadian Stocks Slide Amid Concerns Of Possible U.S. Attacks On Iran
+2027-01-01,us,equity_markets,stressed,0.0791,aol.com,"Wall Street Sees 84% Upside in ServiceNow, One of 2026's Worst Stocks"
+2027-01-01,us,geopolitics,calm,-0.0639,orlandoecho.com,"Iran to host regional summit in bid to resume US war talks; Qatar, Turkey, Saudi Arabia, Egypt and Pakistan expected"
+2027-01-01,us,geopolitics,calm,-0.0629,greatbendpost.com,Cuba signals potential for dialogue after US airstrikes
+2027-01-01,us,geopolitics,calm,-0.0284,news8000.com,Trump declines to rule out sending troops into Cuba
+2027-01-01,us,geopolitics,stressed,0.1405,abc3340.com,Man killed during attempted home invasion in Forestdale
+2027-01-01,us,geopolitics,stressed,0.1336,wboc.com,A stark beginning for Palestinians in Gaza as Israeli strikes kill at least 14
+2027-01-01,us,geopolitics,stressed,0.1305,leadertelegram.com,US launches airstrikes on Cuba and more top photos of the week from Latin America and the Caribbean
+2027-01-01,us,growth_labor,calm,-0.1132,wctv.tv,"Tallahassee-Leon County economic growth outperforms state and national rates, new report shows"
+2027-01-01,us,growth_labor,calm,0.0062,wn.com,Unemployment Stats Look Good. Why Aren't People Getting Raises?
+2027-01-01,us,growth_labor,calm,0.0081,fox2detroit.com,Michigan unemployment changes in 2027: What you need to know
+2027-01-01,us,growth_labor,stressed,0.0665,fool.com,"If a Recession Is Coming in 2027, History Says There's a Silver Lining for Patient Investors"
+2027-01-01,us,growth_labor,stressed,0.0442,fortune.com,"Goldman Sachs & JPMorgan on oil, Fed, recession in 2027"
+2027-01-01,us,growth_labor,stressed,0.0081,fox2detroit.com,Michigan unemployment changes in 2027: What you need to know
+2027-01-01,us,inflation,calm,0.0016,dailyreckoning.com,The Chained CPI Con | Daily Reckoning
+2027-01-01,us,inflation,stressed,0.0016,dailyreckoning.com,The Chained CPI Con | Daily Reckoning
+2027-01-01,us,monetary_policy,calm,-0.0465,wowt.com,Behavioral health providers seek funds to sue over Nebraska Medicaid rate cuts
+2027-01-01,us,monetary_policy,calm,-0.0293,foodsafetynews.com,In honor of Doug Powell's 'Don't Eat Poop' campaign
+2027-01-01,us,monetary_policy,calm,-0.0226,wpbf.com,Deadline looms for student loan borrowers to reduce their interest rate
+2027-01-01,us,monetary_policy,stressed,0.0669,fool.com,"If the Fed Hikes Again in January, Here's What History Says Is Coming for the Stock Market"
+2027-01-01,us,monetary_policy,stressed,0.0534,niagara-gazette.com,"Average US 30-year mortgage rate rises to 7.25%, the highest in six weeks"
+2027-01-01,us,monetary_policy,stressed,-0.0113,herald-dispatch.com,PSC OKs WVAW 4.9% average water rate hike despite criticism |
+2027-01-01,us,trade_tariffs,calm,-0.0880,wdbo.com,Trump boosts tariff on autos from Canada to 35% from 25%
+2027-01-01,us,trade_tariffs,calm,-0.0718,almomento.net,Trump eleva del 25 % al 35 % aranceles a vehículos de Canadá
+2027-01-01,us,trade_tariffs,calm,-0.0710,journalgazette.net,Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move
+2027-01-01,us,trade_tariffs,stressed,0.0977,oilprice.com,Trump's Proposed 50% Tariffs Threaten North America's Auto Industry
+2027-01-01,us,trade_tariffs,stressed,0.0853,marketplace.org,How new copper tariffs might affect prices in 2027
+2027-01-01,us,trade_tariffs,stressed,0.0498,wn.com,"Already Battered by U.S. Tariffs, Canada's Auto Industry Just Got Hit With New Ones"
